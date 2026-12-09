@@ -1,0 +1,11 @@
+{
+  "programaciones": {
+    "$uid": {
+      ".read": "auth != null && auth.uid === $uid",
+      ".write": "auth != null && auth.uid === $uid",
+      "$materia": {
+        ".validate": "newData.hasChildren(['json','t']) && newData.child('json').isString() && newData.child('json').val().length < 2000000 && newData.child('t').isNumber()"
+      }
+    }
+  }
+}

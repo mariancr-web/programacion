@@ -1,0 +1,2176 @@
+{
+ "1eso-byg": {
+  "codigo": "BYG.1",
+  "bloques": {
+   "A": "Proyecto científico",
+   "B": "Geología",
+   "C": "La célula",
+   "D": "Seres vivos",
+   "E": "Ecología y sostenibilidad"
+  },
+  "competencias": [
+   {
+    "id": "1",
+    "texto": "Interpretar y transmitir información y datos científicos, argumentando sobre ellos y utilizando diferentes formatos para analizar conceptos y procesos de las ciencias biológicas y geológicas.",
+    "descriptores": [
+     "CCL1",
+     "CCL2",
+     "CCL5",
+     "STEM4",
+     "CD2",
+     "CD3",
+     "CCEC4"
+    ]
+   },
+   {
+    "id": "2",
+    "texto": "Identificar, localizar y seleccionar información, contrastando su veracidad, organizándose y evaluándola críticamente, para resolver preguntas relacionadas con las Ciencias Biológicas y Geológicas.",
+    "descriptores": [
+     "CCL3",
+     "STEM4",
+     "CD1",
+     "CD2",
+     "CD3",
+     "CD4",
+     "CD5",
+     "CPSAA4"
+    ]
+   },
+   {
+    "id": "3",
+    "texto": "Planificar y desarrollar proyectos de investigación, siguiendo los pasos de las metodologías científicas y cooperando, cuando sea necesario, para indagar en aspectos relacionados con las ciencias geológicas y biológicas.",
+    "descriptores": [
+     "CCL1",
+     "CCL2",
+     "STEM2",
+     "STEM3",
+     "STEM4",
+     "CD1",
+     "CD2",
+     "CPSAA3",
+     "CE3"
+    ]
+   },
+   {
+    "id": "4",
+    "texto": "Utilizar el razonamiento y el pensamiento computacional, analizando críticamente las respuestas y soluciones y reformulando el procedimiento, si fuera necesario, para resolver problemas o dar explicación a procesos de la vida cotidiana relacionados con la Biología y la Geología.",
+    "descriptores": [
+     "STEM1",
+     "STEM2",
+     "CD5",
+     "CPSAA5",
+     "CE1",
+     "CE3",
+     "CCEC4"
+    ]
+   },
+   {
+    "id": "5",
+    "texto": "Analizar los efectos de determinadas acciones sobre el medioambiente y la salud, basándose en los fundamentos de las Ciencias Biológicas y de la Tierra, para promover y adoptar hábitos que eviten o minimicen los impactos medioambientales negativos, sean compatibles con un desarrollo sostenible y permitan mantener y mejorar la salud individual y colectiva, todo ello teniendo como marco el entorno andaluz.",
+    "descriptores": [
+     "STEM2",
+     "STEM5",
+     "CD4",
+     "CPSAA1",
+     "CPSAA2",
+     "CC3",
+     "CC4",
+     "CE1"
+    ]
+   },
+   {
+    "id": "6",
+    "texto": "Analizar los elementos de un paisaje concreto valorándolo como patrimonio natural y utilizando conocimientos sobre Geología y Ciencias de la Tierra para explicar su historia geológica, proponer acciones encaminadas a su protección e identificar posibles riesgos naturales.",
+    "descriptores": [
+     "STEM1",
+     "STEM2",
+     "STEM4",
+     "STEM5",
+     "CD1",
+     "CC4",
+     "CE1",
+     "CCEC1"
+    ]
+   }
+  ],
+  "criterios": [
+   {
+    "id": "1.1",
+    "ce": "1",
+    "texto": "Analizar y describir conceptos y procesos biológicos y geológicos básicos relacionados con los saberes de la materia de Biología y Geología, interpretando, localizando y seleccionando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas, explicando en una o más lenguas las principales teorías vinculadas con la materia y su relación con la mejora de la vida de las personas, iniciando una actitud crítica sobre la potencialidad de su propia participación en la toma de decisiones y expresando e interpretando conclusiones.",
+    "saberes": [
+     "BYG.1.B.1",
+     "BYG.1.B.5",
+     "BYG.1.C.1",
+     "BYG.1.D.1",
+     "BYG.1.D.6"
+    ]
+   },
+   {
+    "id": "1.2",
+    "ce": "1",
+    "texto": "Facilitar la comprensión y análisis de la información sobre procesos biológicos y geológicos o trabajos científicos de manera que se facilite su comprensión, transmitiéndola, utilizando la terminología básica y seleccionando los formatos adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales) para su transmisión mediante ejemplos y generalizaciones.",
+    "saberes": [
+     "BYG.1.B.4"
+    ]
+   },
+   {
+    "id": "1.3",
+    "ce": "1",
+    "texto": "Analizar y explicar fenómenos biológicos y geológicos a través de ejemplificaciones, representándolos mediante modelos y diagramas sencillos, y reconociendo e iniciando, cuando sea necesario, el uso de los pasos del diseño de ingeniería (identificación del problema, exploración, diseño, creación, evaluación y mejora).",
+    "saberes": [
+     "BYG.1.B.2",
+     "BYG.1.B.3",
+     "BYG.1.C.2"
+    ]
+   },
+   {
+    "id": "2.1",
+    "ce": "2",
+    "texto": "Resolver, explicar, identificar e interpretar cuestiones básicas sobre la Biología y Geología, localizando, seleccionando y organizando información mediante el uso de distintas fuentes y citándolas correctamente.",
+    "saberes": [
+     "BYG.1.B.6",
+     "BYG.1.D.2",
+     "BYG.1.D.3"
+    ]
+   },
+   {
+    "id": "2.2",
+    "ce": "2",
+    "texto": "Localizar e identificar la información sobre temas biológicos y geológicos con base científica, a través de distintos medios, comparando aquellas fuentes que tengan criterios de validez, calidad, actualidad y fiabilidad, distinguiéndola de las pseudociencias, bulos, teorías conspiratorias y creencias infundadas, y elegir los elementos clave en su interpretación que le permitan mantener una actitud escéptica ante estos.",
+    "saberes": [
+     "BYG.1.B.7",
+     "BYG.1.E.5"
+    ]
+   },
+   {
+    "id": "2.3",
+    "ce": "2",
+    "texto": "Iniciarse en la valoración de la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella con independencia de su etnia, sexo o cultura, destacando y reconociendo el papel de las mujeres científicas, fomentando vocaciones científicas desde una perspectiva de género, y entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución.",
+    "saberes": [
+     "BYG.1.A.8",
+     "BYG.1.C.2"
+    ]
+   },
+   {
+    "id": "3.1",
+    "ce": "3",
+    "texto": "Analizar y plantear preguntas e hipótesis e intentar realizar predicciones sobre fenómenos biológicos o geológicos que puedan ser respondidas o contrastadas, utilizando métodos científicos, intentando explicar fenómenos biológicos y geológicos sencillos, y realizar predicciones sobre estos.",
+    "saberes": [
+     "BYG.1.A.1",
+     "BYG.1.A.2",
+     "BYG.1.A.3"
+    ]
+   },
+   {
+    "id": "3.2",
+    "ce": "3",
+    "texto": "Diseñar la experimentación, la toma de datos y el análisis de fenómenos biológicos y geológicos de modo que permitan responder a preguntas concretas sencillas y contrastar una hipótesis planteada.",
+    "saberes": [
+     "BYG.1.A.4",
+     "BYG.1.D.5"
+    ]
+   },
+   {
+    "id": "3.3",
+    "ce": "3",
+    "texto": "Realizar experimentos sencillos y tomar datos cuantitativos o cualitativos sobre fenómenos biológicos y geológicos utilizando los instrumentos, herramientas o técnicas adecuadas con corrección.",
+    "saberes": [
+     "BYG.1.A.4",
+     "BYG.1.A.5",
+     "BYG.1.A.6",
+     "BYG.1.C.3"
+    ]
+   },
+   {
+    "id": "3.4",
+    "ce": "3",
+    "texto": "Interpretar los resultados obtenidos en un proyecto de investigación utilizando, cuando sea necesario, herramientas matemáticas y tecnológicas.",
+    "saberes": [
+     "BYG.1.A.7",
+     "BYG.1.A.8",
+     "BYG.1.A.9"
+    ]
+   },
+   {
+    "id": "3.5",
+    "ce": "3",
+    "texto": "Cooperar dentro de un proyecto científico sencillo asumiendo responsablemente una función concreta, utilizando espacios virtuales cuando sea necesario, respetando la diversidad y la igualdad de género, y favoreciendo la inclusión.",
+    "saberes": [
+     "BYG.1.A.9",
+     "BYG.1.D.1"
+    ]
+   },
+   {
+    "id": "4.1",
+    "ce": "4",
+    "texto": "Analizar y resolver problemas o dar explicación a procesos biológicos o geológicos sencillos, utilizando conocimientos, datos e información aportados por el docente, el razonamiento lógico, el pensamiento computacional o recursos digitales.",
+    "saberes": [
+     "BYG.1.B.2",
+     "BYG.1.D.3",
+     "BYG.1.D.1"
+    ]
+   },
+   {
+    "id": "4.2",
+    "ce": "4",
+    "texto": "Analizar críticamente la solución a un problema sencillo sobre fenómenos biológicos y geológicos.",
+    "saberes": [
+     "BYG.1.B.4",
+     "BYG.1.D.2"
+    ]
+   },
+   {
+    "id": "5.1",
+    "ce": "5",
+    "texto": "Iniciarse en la relación basada en fundamentos científicos de la preservación de la biodiversidad , la conservación del medioambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida, reconociendo la riqueza de la biodiversidad en Andalucía.",
+    "saberes": [
+     "BYG.1.B.3",
+     "BYG.1.B.4",
+     "BYG.1.D.4",
+     "BYG.1.E.1",
+     "BYG.1.E.2",
+     "BYG.1.E.3"
+    ]
+   },
+   {
+    "id": "5.2",
+    "ce": "5",
+    "texto": "Proponer y adoptar hábitos sostenibles básicos, analizando de una manera crítica las actividades propias y ajenas, a partir de los propios razonamientos, de los conocimientos adquiridos y de la información disponible.",
+    "saberes": [
+     "BYG.1.B.3",
+     "BYG.1.B.4",
+     "BYG.1.D.4",
+     "BYG.1.E.6",
+     "BYG.1.E.7",
+     "BYG.1.E.8"
+    ]
+   },
+   {
+    "id": "5.3",
+    "ce": "5",
+    "texto": "Proponer y adoptar los hábitos saludables más relevantes, analizando los acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos.",
+    "saberes": [
+     "BYG.1.D.5"
+    ]
+   },
+   {
+    "id": "6.1",
+    "ce": "6",
+    "texto": "Valorar la importancia del paisaje como patrimonio natural, analizando la fragilidad de los elementos que lo componen.",
+    "saberes": [
+     "BYG.1.B.6",
+     "BYG.1.D.2"
+    ]
+   },
+   {
+    "id": "6.2",
+    "ce": "6",
+    "texto": "Interpretar básicamente el paisaje analizando sus elementos y reflexionando sobre el impacto ambiental y los riesgos naturales derivados de determinadas acciones humanas.",
+    "saberes": [
+     "BYG.1.B.5",
+     "BYG.1.D.3",
+     "BYG.1.E.4"
+    ]
+   },
+   {
+    "id": "6.3",
+    "ce": "6",
+    "texto": "Reflexionar de forma elemental sobre los riesgos naturales mediante el análisis de los elementos de un paisaje.",
+    "saberes": [
+     "BYG.1.B.7",
+     "BYG.1.B.8"
+    ]
+   }
+  ],
+  "saberes": [
+   {
+    "id": "BYG.1.A.1",
+    "texto": "Formulación de hipótesis, preguntas y conjeturas: planteamiento con perspectiva científica.",
+    "bloque": "A"
+   },
+   {
+    "id": "BYG.1.A.2",
+    "texto": "Estrategias para la búsqueda de información, la colaboración y la comunicación de procesos, resultados o ideas científicas: herramientas digitales y formatos de uso frecuente en ciencia (presentación, gráfica, vídeo, póster, informe, etc.).",
+    "bloque": "A"
+   },
+   {
+    "id": "BYG.1.A.3",
+    "texto": "Fuentes fidedignas de información científica: reconocimiento y utilización.",
+    "bloque": "A"
+   },
+   {
+    "id": "BYG.1.A.4",
+    "texto": "La respuesta a cuestiones científicas mediante la experimentación y el trabajo de campo: utilización de los instrumentos y espacios necesarios (laboratorio, aulas, entorno, etc.) de forma adecuada.",
+    "bloque": "A"
+   },
+   {
+    "id": "BYG.1.A.5",
+    "texto": "Modelado como método de representación y comprensión de procesos o elementos de la naturaleza.",
+    "bloque": "A"
+   },
+   {
+    "id": "BYG.1.A.6",
+    "texto": "Métodos de observación y de toma de datos de fenómenos naturales.",
+    "bloque": "A"
+   },
+   {
+    "id": "BYG.1.A.7",
+    "texto": "Métodos de análisis de resultados. Diferenciación entre correlación y causalidad.",
+    "bloque": "A"
+   },
+   {
+    "id": "BYG.1.A.8",
+    "texto": "La labor científica y las personas dedicadas a la ciencia: contribución a las ciencias biológicas y geológicas e importancia social. El papel de la mujer en la ciencia. Personas dedicadas a la ciencia en Andalucía.",
+    "bloque": "A"
+   },
+   {
+    "id": "BYG.1.A.9",
+    "texto": "Estrategias de cooperación y funciones a desempeñar en proyectos científicos de ámbito académico y escolar. La importancia del respeto a la diversidad, igualdad de género e inclusión.",
+    "bloque": "A"
+   },
+   {
+    "id": "BYG.1.B.1",
+    "texto": "Conceptos de roca y mineral: características y propiedades.",
+    "bloque": "B"
+   },
+   {
+    "id": "BYG.1.B.2",
+    "texto": "Estrategias de clasificación de las rocas sedimentarias, metamórficas e ígneas. Ciclo de las rocas.",
+    "bloque": "B"
+   },
+   {
+    "id": "BYG.1.B.3",
+    "texto": "Rocas y minerales relevantes o del entorno: identificación.",
+    "bloque": "B"
+   },
+   {
+    "id": "BYG.1.B.4",
+    "texto": "Usos de los minerales y las rocas: su utilización en la fabricación de materiales y objetos cotidianos.",
+    "bloque": "B"
+   },
+   {
+    "id": "BYG.1.B.5",
+    "texto": "La estructura básica de la geosfera, atmósfera e hidrosfera.",
+    "bloque": "B"
+   },
+   {
+    "id": "BYG.1.B.6",
+    "texto": "Reconocimiento de las características del planeta Tierra que permiten el desarrollo de la vida.",
+    "bloque": "B"
+   },
+   {
+    "id": "BYG.1.B.7",
+    "texto": "Determinación de los riesgos e impactos sobre el medioambiente. Comprensión del grado de influencia humana en los mismos.",
+    "bloque": "B"
+   },
+   {
+    "id": "BYG.1.B.8",
+    "texto": "Valoración de los riesgos naturales en Andalucía. Origen y prevención.",
+    "bloque": "B"
+   },
+   {
+    "id": "BYG.1.C.1",
+    "texto": "La célula como unidad estructural y funcional de los seres vivos.",
+    "bloque": "C"
+   },
+   {
+    "id": "BYG.1.C.2",
+    "texto": "La célula procariota, la célula eucariota animal y la célula eucariota vegetal, y sus partes.",
+    "bloque": "C"
+   },
+   {
+    "id": "BYG.1.C.3",
+    "texto": "Observación y comparación de muestras microscópicas.",
+    "bloque": "C"
+   },
+   {
+    "id": "BYG.1.D.1",
+    "texto": "Los seres vivos: diferenciación y clasificación en los principales reinos.",
+    "bloque": "D"
+   },
+   {
+    "id": "BYG.1.D.2",
+    "texto": "Los principales grupos taxonómicos: observación de especies del entorno y clasificación a partir de sus características distintivas.",
+    "bloque": "D"
+   },
+   {
+    "id": "BYG.1.D.3",
+    "texto": "Las especies del entorno: estrategias de identificación (guías, claves dicotómicas, herramientas digitales, visu, etc.).",
+    "bloque": "D"
+   },
+   {
+    "id": "BYG.1.D.4",
+    "texto": "Conocimiento y valoración de la biodiversidad de Andalucía y las estrategias actuales para su conservación.",
+    "bloque": "D"
+   },
+   {
+    "id": "BYG.1.D.5",
+    "texto": "Análisis de los aspectos positivos y negativos para la salud humana de los cinco reinos de los seres vivos.",
+    "bloque": "D"
+   },
+   {
+    "id": "BYG.1.D.6",
+    "texto": "Los animales como seres sintientes: semejanzas y diferencias con los seres vivos no sintientes. Importancia de la función de relación en todos los seres vivos.",
+    "bloque": "D"
+   },
+   {
+    "id": "BYG.1.E.1",
+    "texto": "Los ecosistemas del entorno, sus componentes bióticos y abióticos y los tipos de relaciones intraespecíficas e interespecíficas.",
+    "bloque": "E"
+   },
+   {
+    "id": "BYG.1.E.2",
+    "texto": "La importancia de la conservación de los ecosistemas, la biodiversidad y la implantación de un modelo de desarrollo sostenible. Ecosistemas andaluces.",
+    "bloque": "E"
+   },
+   {
+    "id": "BYG.1.E.3",
+    "texto": "Las funciones de la atmósfera y la hidrosfera y su papel esencial para la vida en la Tierra.",
+    "bloque": "E"
+   },
+   {
+    "id": "BYG.1.E.4",
+    "texto": "Las interacciones entre atmósfera, hidrosfera, geosfera y biosfera, su papel en la edafogénesis y en el modelado del relieve y su importancia para la vida. Las funciones del suelo.",
+    "bloque": "E"
+   },
+   {
+    "id": "BYG.1.E.5",
+    "texto": "Análisis de las causas del cambio climático y de sus consecuencias sobre los ecosistemas.",
+    "bloque": "E"
+   },
+   {
+    "id": "BYG.1.E.6",
+    "texto": "Valoración de la importancia de los hábitos sostenibles (consumo responsable, gestión de residuos, respeto al medioambiente), para combatir los problemas ambientales del siglo XXI (escasez de recursos, generación de residuos, contaminación, pérdida de biodiversidad).",
+    "bloque": "E"
+   },
+   {
+    "id": "BYG.1.E.7",
+    "texto": "La relación entre la salud medioambiental, humana y de otros seres vivos: one health (una sola anatomía y la fisiología básicas de los aparatos digestivo, respiratorio, circulatorio y excretor.",
+    "bloque": "E"
+   },
+   {
+    "id": "BYG.1.E.8",
+    "texto": "Valoración de la contribución de las ciencias ambientales y el desarrollo sostenible, a los desafíos medioambientales del siglo XXI. Análisis de actuaciones individuales y colectivas que contribuyan a la consecución de los Objetivos de Desarrollo Sostenible de Naciones Unidas.",
+    "bloque": "E"
+   }
+  ]
+ },
+ "2eso-fyq": {
+  "codigo": "FYQ.2",
+  "bloques": {
+   "A": "Las destrezas científicas básicas",
+   "B": "La materia",
+   "C": "La energía",
+   "D": "La interacción",
+   "E": "El cambio"
+  },
+  "competencias": [
+   {
+    "id": "1",
+    "texto": "Comprender y relacionar los motivos por los que ocurren los principales fenómenos fisicoquímicos del entorno, explicándolos en términos de las leyes y teorías científicas adecuadas, para resolver problemas con el fin de aplicarlas para mejorar la realidad cercana y la calidad de vida humana.",
+    "descriptores": [
+     "CCL1",
+     "STEM1",
+     "STEM2",
+     "STEM4",
+     "CPSAA4"
+    ]
+   },
+   {
+    "id": "2",
+    "texto": "Expresar las observaciones realizadas por el alumnado en forma de preguntas, formulando hipótesis, para explicarlas y demostrando dichas hipótesis a través de la experimentación científica, la indagación y la búsqueda de evidencias, para desarrollar los razonamientos propios del pensamiento científico y mejorar las destrezas en el uso de las metodologías científicas.",
+    "descriptores": [
+     "CCL1",
+     "CCL3",
+     "STEM1",
+     "STEM2",
+     "CD1",
+     "CPSAA4",
+     "CE1",
+     "CCEC3"
+    ]
+   },
+   {
+    "id": "3",
+    "texto": "Manejar con soltura las reglas y normas básicas de la física y la química en lo referente al lenguaje de la IUPAC, al lenguaje matemático, al empleo de unidades de medida correctas, al uso seguro del laboratorio y a la interpretación y producción de datos e información en diferentes formatos y fuentes (textos, enunciados, tablas, gráficas, informes, manuales, diagramas, fórmulas, esquemas, modelos, símbolos, etc.), para reconocer el carácter universal y transversal del lenguaje científico y la necesidad de una comunicación fiable en investigación y ciencia entre diferentes países y culturas.",
+    "descriptores": [
+     "STEM4",
+     "STEM5",
+     "CD3",
+     "CPSAA2",
+     "CC1",
+     "CCEC2",
+     "CCEC4"
+    ]
+   },
+   {
+    "id": "4",
+    "texto": "Utilizar de forma crítica, eficiente y segura plataformas digitales y recursos variados, tanto para el trabajo individual como en equipo, para fomentar la creatividad, el desarrollo personal y el aprendizaje individual y social, mediante la consulta de información, la creación de materiales y la comunicación efectiva en los diferentes entornos de aprendizaje.",
+    "descriptores": [
+     "CCL2",
+     "CCL3",
+     "STEM4",
+     "CD1",
+     "CD2",
+     "CPSAA3",
+     "CE3",
+     "CCEC4"
+    ]
+   },
+   {
+    "id": "5",
+    "texto": "Utilizar las estrategias propias del trabajo colaborativo, potenciando el crecimiento entre iguales como base emprendedora de una comunidad científica crítica, ética y eficiente, para comprender la importancia de la ciencia en la mejora de la sociedad andaluza y global, las aplicaciones y repercusiones de los avances científicos, la preservación de la salud y la conservación sostenible del medioambiente.",
+    "descriptores": [
+     "CCL5",
+     "CP3",
+     "STEM3",
+     "STEM5",
+     "CD3",
+     "CPSAA3",
+     "CC3",
+     "CE2"
+    ]
+   },
+   {
+    "id": "6",
+    "texto": "Comprender y valorar la ciencia como una construcción colectiva en continuo cambio y evolución, en la que no solo participan las personas dedicadas a la ciencia, sino que también requiere de una interacción con el resto de la sociedad, para obtener resultados que repercutan en el avance tecnológico, económico, ambiental y social.",
+    "descriptores": [
+     "STEM2",
+     "STEM5",
+     "CD4",
+     "CPSAA1",
+     "CPSAA4",
+     "CC4",
+     "CCEC1"
+    ]
+   }
+  ],
+  "criterios": [
+   {
+    "id": "1.1",
+    "ce": "1",
+    "texto": "Identificar, comprender y explicar, siguiendo las orientaciones del profesorado, en su entorno próximo, los fenómenos fisicoquímicos cotidianos más relevantes, explicarlos en términos básicos de los principios, teorías y leyes científicas estudiadas y expresarlos con coherencia y corrección, utilizando al menos dos soportes y dos medios de comunicación.",
+    "saberes": [
+     "FYQ.2.A.5",
+     "FYQ.2.B.1",
+     "FYQ.2.C.1",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.2"
+    ]
+   },
+   {
+    "id": "1.2",
+    "ce": "1",
+    "texto": "Resolver los problemas fisicoquímicos que se le proponen, en situaciones habituales de escasa complejidad, aplicando los aspectos básicos de las leyes y teorías científicas estudiadas, razonando los procedimientos utilizados para encontrar y comprobar la(s) solución(es) obtenidas y expresando adecuadamente los resultados.",
+    "saberes": [
+     "FYQ.2.A.2",
+     "FYQ.2.A.4",
+     "FYQ.2.B.1",
+     "FYQ.2.C.4",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.2"
+    ]
+   },
+   {
+    "id": "1.3",
+    "ce": "1",
+    "texto": "Reconocer y describir en el entorno inmediato, siguiendo las orientaciones del profesorado, situaciones problemáticas reales de índole científica y emprender, de forma guiada, iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, reflexionando de forma motivada acerca de su impacto en la sociedad.",
+    "saberes": [
+     "FYQ.2.A.1",
+     "FYQ.2.C.2",
+     "FYQ.2.C.3",
+     "FYQ.2.C.4",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.1",
+     "FYQ.2.E.2"
+    ]
+   },
+   {
+    "id": "2.1",
+    "ce": "2",
+    "texto": "Aplicar, de forma guiada, las metodologías propias de la ciencia para identificar y describir fenómenos que suceden en el entorno inmediato a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental y el razonamiento lógicomatemático, reflexionando de forma argumentada acerca de aquellas pseudocientíficas que no admiten comprobación experimental.",
+    "saberes": [
+     "FYQ.2.B.2",
+     "FYQ.2.C.1",
+     "FYQ.2.C.2",
+     "FYQ.2.C.3",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.1"
+    ]
+   },
+   {
+    "id": "2.2",
+    "ce": "2",
+    "texto": "Seleccionar, de forma guiada, de acuerdo con la naturaleza de las cuestiones que se traten, una manera adecuada de comprobar o refutar las hipótesis formuladas, para diseñar estrategias sencillas de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada.",
+    "saberes": [
+     "FYQ.2.A.2",
+     "FYQ.2.B.2",
+     "FYQ.2.C.1",
+     "FYQ.2.C.2",
+     "FYQ.2.C.3",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2"
+    ]
+   },
+   {
+    "id": "2.3",
+    "ce": "2",
+    "texto": "Aplicar, siguiendo las orientaciones del profesorado, las leyes y teorías científicas estudiadas para formular cuestiones e hipótesis, en situaciones habituales de la realidad, de manera razonada y coherente con el conocimiento científico existente y diseñar, de forma guiada, los procedimientos experimentales o deductivos necesarios para resolverlas.",
+    "saberes": [
+     "FYQ.2.A.1",
+     "FYQ.2.A.5",
+     "FYQ.2.B.1",
+     "FYQ.2.B.2",
+     "FYQ.2.C.1",
+     "FYQ.2.C.2",
+     "FYQ.2.C.4",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.2"
+    ]
+   },
+   {
+    "id": "3.1",
+    "ce": "3",
+    "texto": "Emplear datos a un nivel básico y en los formatos que se indiquen para interpretar y transmitir información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso, siguiendo las orientaciones del profesorado, lo más relevante para la resolución de un problema.",
+    "saberes": [
+     "FYQ.2.A.4",
+     "FYQ.2.B.1",
+     "FYQ.2.C.1",
+     "FYQ.2.C.4",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2"
+    ]
+   },
+   {
+    "id": "3.2",
+    "ce": "3",
+    "texto": "Aplicar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas básicas matemáticas y unas mínimas reglas de nomenclatura, para facilitar una comunicación efectiva con toda la comunidad científica.",
+    "saberes": [
+     "FYQ.2.A.4",
+     "FYQ.2.B.1",
+     "FYQ.2.C.1",
+     "FYQ.2.C.4",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2"
+    ]
+   },
+   {
+    "id": "3.3",
+    "ce": "3",
+    "texto": "Poner en práctica, de forma responsable y siguiendo las indicaciones del profesorado, las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, como forma de conocer y prevenir los riesgos y de asegurar la salud propia y colectiva, la conservación sostenible del medioambiente y el respeto por las instalaciones.",
+    "saberes": [
+     "FYQ.2.A.2",
+     "FYQ.2.A.3",
+     "FYQ.2.B.2",
+     "FYQ.2.C.2",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.2"
+    ]
+   },
+   {
+    "id": "4.1",
+    "ce": "4",
+    "texto": "Utilizar al menos dos recursos tradicionales y dos digitales, para el aprendizaje y para participar y colaborar con otros miembros de la comunidad educativa, con respeto hacia docentes y estudiantes y reflexionando de forma argumentada acerca de las aportaciones de cada participante.",
+    "saberes": [
+     "FYQ.2.A.3",
+     "FYQ.2.B.1",
+     "FYQ.2.C.2",
+     "FYQ.2.C.3",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.2"
+    ]
+   },
+   {
+    "id": "4.2",
+    "ce": "4",
+    "texto": "Trabajar de forma adecuada y versátil con al menos dos medios tradicionales y dos digitales, en la consulta de información y la elaboración de contenidos, seleccionando, siguiendo las orientaciones del profesorado y de forma argumentada, las fuentes más fiables y desechando las menos adecuadas para la mejora del aprendizaje propio y colectivo.",
+    "saberes": [
+     "FYQ.2.A.3",
+     "FYQ.2.A.5",
+     "FYQ.2.B.2",
+     "FYQ.2.C.2",
+     "FYQ.2.C.3",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.1"
+    ]
+   },
+   {
+    "id": "5.1",
+    "ce": "5",
+    "texto": "Participar en interacciones constructivas y coeducativas, a través de actividades previamente planificadas de cooperación y del uso de las estrategias propias del trabajo colaborativo, como forma de establecer un medio de trabajo eficiente en la ciencia.",
+    "saberes": [
+     "FYQ.2.A.2",
+     "FYQ.2.A.3",
+     "FYQ.2.C.2",
+     "FYQ.2.C.3",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.2"
+    ]
+   },
+   {
+    "id": "5.2",
+    "ce": "5",
+    "texto": "Emprender, de forma guiada y de acuerdo a la metodología adecuada, proyectos científicos que involucren al alumnado en la mejora de la sociedad andaluza y global y que creen valor para el individuo y para la comunidad.",
+    "saberes": [
+     "FYQ.2.A.1",
+     "FYQ.2.A.5",
+     "FYQ.2.C.2",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.2"
+    ]
+   },
+   {
+    "id": "6.1",
+    "ce": "6",
+    "texto": "Conocer y apreciar a través del análisis histórico de los hombres y mujeres de ciencia y los avances científicos, que la ciencia es un proceso en permanente construcción y, reconocer las repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medioambiente.",
+    "saberes": [
+     "FYQ.2.A.6",
+     "FYQ.2.C.2",
+     "FYQ.2.C.3",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.2"
+    ]
+   },
+   {
+    "id": "6.2",
+    "ce": "6",
+    "texto": "Identificar, de forma guiada, en el entorno próximo y en situaciones de actualidad las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad para reconocer la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos.",
+    "saberes": [
+     "FYQ.2.A.5",
+     "FYQ.2.A.6",
+     "FYQ.2.C.2",
+     "FYQ.2.C.3",
+     "FYQ.2.D.1",
+     "FYQ.2.D.2",
+     "FYQ.2.E.1",
+     "FYQ.2.E.2"
+    ]
+   }
+  ],
+  "saberes": [
+   {
+    "id": "FYQ.2.A.1",
+    "texto": "Metodologías de la investigación científica: identificación y formulación de cuestiones, elaboración de hipótesis y comprobación experimental de las mismas.",
+    "bloque": "A"
+   },
+   {
+    "id": "FYQ.2.A.2",
+    "texto": "Trabajo experimental y proyectos de investigación: estrategias en la resolución de problemas y en el desarrollo de las investigaciones mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones.",
+    "bloque": "A"
+   },
+   {
+    "id": "FYQ.2.A.3",
+    "texto": "Diversos entornos y recursos de aprendizaje científico, como el laboratorio o los entornos virtuales: materiales, sustancias y herramientas tecnológicas, atendiendo a las normas de uso de cada espacio para asegurar la conservación de la salud propia y comunitaria, la seguridad en redes y el respeto hacia el medioambiente.",
+    "bloque": "A"
+   },
+   {
+    "id": "FYQ.2.A.4",
+    "texto": "Uso del lenguaje científico, incluyendo el manejo adecuado de sistemas de unidades, utilizando preferentemente el Sistema Internacional de Unidades y la notación científica para expresar los resultados, y herramientas matemáticas, para conseguir una comunicación argumentada con diferentes entornos científicos y de aprendizaje.",
+    "bloque": "A"
+   },
+   {
+    "id": "FYQ.2.A.5",
+    "texto": "Interpretación y producción de información científica en diferentes formatos y a partir de diferentes medios para desarrollar un criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria.",
+    "bloque": "A"
+   },
+   {
+    "id": "FYQ.2.A.6",
+    "texto": "Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química para el avance y la mejora de la sociedad. La Ciencia en Andalucía.",
+    "bloque": "A"
+   },
+   {
+    "id": "FYQ.2.B.1",
+    "texto": "Teoría cinético-molecular: aplicación a observaciones sobre la materia para explicar sus propiedades, los estados de agregación y los cambios de estado, y la formación de mezclas y disoluciones, así como la concentración de las mismas y las leyes de los gases ideales.",
+    "bloque": "B"
+   },
+   {
+    "id": "FYQ.2.B.2",
+    "texto": "Realización de experimentos relacionados con los sistemas materiales para conocer y describir sus propiedades; densidad, composición y clasificación, así como los métodos de separación de una mezcla.",
+    "bloque": "B"
+   },
+   {
+    "id": "FYQ.2.C.1",
+    "texto": "Formulación de cuestiones e hipótesis sobre la energía, el calor y el equilibrio térmico, sus manifestaciones y sus propiedades, y explicación del concepto de temperatura en términos del modelo cinético-molecular, para describirla como la causa de todos los procesos de cambio.",
+    "bloque": "C"
+   },
+   {
+    "id": "FYQ.2.C.2",
+    "texto": "Diseño y comprobación experimental de hipótesis, relacionadas con el uso doméstico e industrial de la energía en sus distintas formas y las transformaciones entre ellas.",
+    "bloque": "C"
+   },
+   {
+    "id": "FYQ.2.C.3",
+    "texto": "Elaboración fundamentada de hipótesis sobre el medioambiente y la sostenibilidad a partir de las diferencias entre fuentes de energía renovables y no renovables. Energías renovables en Andalucía.",
+    "bloque": "C"
+   },
+   {
+    "id": "FYQ.2.C.4",
+    "texto": "Análisis y aplicación de los efectos del calor sobre la materia para aplicarlos en situaciones cotidianas.",
+    "bloque": "C"
+   },
+   {
+    "id": "FYQ.2.D.1",
+    "texto": "Identificación de magnitudes que caracterizan un movimiento: posición, trayectoria, desplazamiento y distancia recorrida. Valoración de la importancia de la identificación de un sistema de referencia. Predicción de movimientos sencillos a partir de los conceptos de la cinemática posición, velocidad y aceleración, para formular hipótesis comprobables sobre valores futuros de estas magnitudes, y validación de dichas hipótesis a través del cálculo numérico, la interpretación de gráficas o el trabajo experimental.",
+    "bloque": "D"
+   },
+   {
+    "id": "FYQ.2.D.2",
+    "texto": "Aproximación al concepto de fuerza. Las fuerzas como agentes de cambio: relación de los efectos de las fuerzas, tanto en el estado de movimiento o de reposo de un cuerpo como produciendo deformaciones en los sistemas sobre los que actúan. Máquinas simples.",
+    "bloque": "D"
+   },
+   {
+    "id": "FYQ.2.E.1",
+    "texto": "Análisis de los diferentes tipos de cambios que experimentan los sistemas materiales para relacionarlos con las causas que los producen y con las consecuencias que tienen.",
+    "bloque": "E"
+   },
+   {
+    "id": "FYQ.2.E.2",
+    "texto": "Interpretación de las reacciones químicas a nivel macroscópico y microscópico, en términos del modelo atómicomolecular de la materia y de la teoría de colisiones, para explicar las relaciones de la química con el medioambiente, la tecnología y la sociedad.",
+    "bloque": "E"
+   }
+  ]
+ },
+ "4eso-fyq": {
+  "codigo": "FYQ.4",
+  "bloques": {
+   "A": "Las destrezas científicas básicas",
+   "B": "La materia",
+   "C": "La energía",
+   "D": "La interacción",
+   "E": "El cambio"
+  },
+  "competencias": [
+   {
+    "id": "1",
+    "texto": "Comprender y relacionar los motivos por los que ocurren los principales fenómenos fisicoquímicos del entorno, explicándolos en términos de las leyes y teorías científicas adecuadas para resolver problemas con el fin de aplicarlas para mejorar la realidad cercana y la calidad de vida humana.",
+    "descriptores": [
+     "CCL1",
+     "STEM1",
+     "STEM2",
+     "STEM4",
+     "CPSAA4"
+    ]
+   },
+   {
+    "id": "2",
+    "texto": "Expresar las observaciones realizadas por el alumnado en forma de preguntas, formulando hipótesis, para explicarlas y demostrando dichas hipótesis a través de la experimentación científica, la indagación y la búsqueda de evidencias, para desarrollar los razonamientos propios del pensamiento científico y mejorar las destrezas en el uso de las metodologías científicas.",
+    "descriptores": [
+     "CCL1",
+     "CCL3",
+     "STEM1",
+     "STEM2",
+     "CD1",
+     "CPSAA4",
+     "CE1",
+     "CCEC3"
+    ]
+   },
+   {
+    "id": "3",
+    "texto": "Manejar con soltura las reglas y normas básicas de la física y la química en lo referente al lenguaje de la IUPAC, al lenguaje matemático, al empleo de unidades de medida correctas, al uso seguro del laboratorio y a la interpretación y producción de datos e información en diferentes formatos y fuentes (textos, enunciados, tablas, gráficas, informes, manuales, diagramas, fórmulas, esquemas, modelos, símbolos, etc.), para reconocer el carácter universal y transversal del lenguaje científico y la necesidad de una comunicación fiable en investigación y ciencia entre diferentes países y culturas.",
+    "descriptores": [
+     "STEM4",
+     "STEM5",
+     "CD3",
+     "CPSAA2",
+     "CC1",
+     "CCEC2",
+     "CCEC4"
+    ]
+   },
+   {
+    "id": "4",
+    "texto": "Utilizar de forma crítica, eficiente y segura plataformas digitales y recursos variados, tanto para el trabajo individual como en equipo, para fomentar la creatividad, el desarrollo personal y el aprendizaje individual y social, mediante la consulta de información, la creación de materiales y la comunicación efectiva en los diferentes entornos de aprendizaje.",
+    "descriptores": [
+     "CCL2",
+     "CCL3",
+     "STEM4",
+     "CD1",
+     "CD2",
+     "CPSAA3",
+     "CE3",
+     "CCEC4"
+    ]
+   },
+   {
+    "id": "5",
+    "texto": "Utilizar las estrategias propias del trabajo colaborativo, potenciando el crecimiento entre iguales como base emprendedora de una comunidad científica crítica, ética y eficiente, para comprender la importancia de la ciencia en la mejora de la sociedad andaluza y global, las aplicaciones y repercusiones de los avances científicos, la preservación de la salud y la conservación sostenible del medioambiente.",
+    "descriptores": [
+     "CCL5",
+     "CP3",
+     "STEM3",
+     "STEM5",
+     "CD3",
+     "CPSAA3",
+     "CC3",
+     "CE2"
+    ]
+   },
+   {
+    "id": "6",
+    "texto": "Comprender y valorar la ciencia como una construcción colectiva en continuo cambio y evolución, en la que no solo participan las personas dedicadas a la ciencia, sino que también requiere de una interacción con el resto de la sociedad, para obtener resultados que repercutan en el avance tecnológico, económico, ambiental y social.",
+    "descriptores": [
+     "STEM2",
+     "STEM5",
+     "CD4",
+     "CPSAA1",
+     "CPSAA4",
+     "CC4",
+     "CCEC1"
+    ]
+   }
+  ],
+  "criterios": [
+   {
+    "id": "1.1",
+    "ce": "1",
+    "texto": "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación.",
+    "saberes": [
+     "FYQ.4.A.3",
+     "FYQ.4.B.2",
+     "FYQ.4.B.5",
+     "FYQ.4.C.1",
+     "FYQ.4.D.1",
+     "FYQ.4.D.2",
+     "FYQ.4.D.4",
+     "FYQ.4.E.1",
+     "FYQ.4.E.3",
+     "FYQ.4.E.4"
+    ]
+   },
+   {
+    "id": "1.2",
+    "ce": "1",
+    "texto": "Resolver problemas fisicoquímicos mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando adecuadamente los resultados con corrección y precisión.",
+    "saberes": [
+     "FYQ.4.A.1",
+     "FYQ.4.A.3",
+     "FYQ.4.B.1",
+     "FYQ.4.B.5",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.4",
+     "FYQ.4.D.1",
+     "FYQ.4.D.2",
+     "FYQ.4.D.3",
+     "FYQ.4.D.4",
+     "FYQ.4.E.1",
+     "FYQ.4.E.3"
+    ]
+   },
+   {
+    "id": "1.3",
+    "ce": "1",
+    "texto": "Reconocer y describir situaciones problemáticas reales de índole científica y emprender iniciativas colaborativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, analizando críticamente su impacto en la sociedad y en el medioambiente.",
+    "saberes": [
+     "FYQ.4.A.1",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.3",
+     "FYQ.4.C.5",
+     "FYQ.4.D.2",
+     "FYQ.4.E.1",
+     "FYQ.4.E.2"
+    ]
+   },
+   {
+    "id": "2.1",
+    "ce": "2",
+    "texto": "Emplear las metodologías propias de la ciencia para identificar y describir fenómenos científicos a partir de situaciones tanto observadas en el mundo natural como planteadas a través de enunciados con información textual, gráfica o numérica.",
+    "saberes": [
+     "FYQ.4.A.1",
+     "FYQ.4.B.4",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.3",
+     "FYQ.4.C.5",
+     "FYQ.4.D.1",
+     "FYQ.4.D.4",
+     "FYQ.4.D.5",
+     "FYQ.4.E.2",
+     "FYQ.4.E.3"
+    ]
+   },
+   {
+    "id": "2.2",
+    "ce": "2",
+    "texto": "Predecir, para las cuestiones planteadas, respuestas que se puedan comprobar con las herramientas y conocimientos adquiridos, tanto de forma experimental como deductiva, aplicando el razonamiento lógico-matemático en su proceso de validación.",
+    "saberes": [
+     "FYQ.4.A.1",
+     "FYQ.4.B.1",
+     "FYQ.4.B.3",
+     "FYQ.4.B.5",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.5",
+     "FYQ.4.D.1",
+     "FYQ.4.D.6",
+     "FYQ.4.E.1",
+     "FYQ.4.E.4"
+    ]
+   },
+   {
+    "id": "2.3",
+    "ce": "2",
+    "texto": "Aplicar las leyes y teorías científicas más importantes para validar hipótesis, de manera informada y coherente con el conocimiento científico existente, diseñando los procedimientos experimentales o deductivos necesarios para resolverlas y analizan los resultados críticamente.",
+    "saberes": [
+     "FYQ.4.A.4",
+     "FYQ.4.B.5",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.4",
+     "FYQ.4.D.1",
+     "FYQ.4.D.2",
+     "FYQ.4.D.4",
+     "FYQ.4.E.1",
+     "FYQ.4.E.2",
+     "FYQ.4.E.3",
+     "FYQ.4.E.4"
+    ]
+   },
+   {
+    "id": "3.1",
+    "ce": "3",
+    "texto": "Emplear fuentes variadas, fiables y seguras para seleccionar, interpretar. organizar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada una de ellas contiene, extrayendo en cada caso lo más relevante para la resolución de un problema y desechando todo lo que sea irrelevante.",
+    "saberes": [
+     "FYQ.4.A.3",
+     "FYQ.4.B.3",
+     "FYQ.4.B.4",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.5",
+     "FYQ.4.D.2",
+     "FYQ.4.D.6",
+     "FYQ.4.E.1",
+     "FYQ.4.E.2"
+    ]
+   },
+   {
+    "id": "3.2",
+    "ce": "3",
+    "texto": "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de nomenclatura avanzadas, para facilitar una comunicación efectiva con toda la comunidad científica.",
+    "saberes": [
+     "FYQ.4.A.3",
+     "FYQ.4.B.1",
+     "FYQ.4.B.5",
+     "FYQ.4.B.6",
+     "FYQ.4.B.7",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.3",
+     "FYQ.4.C.4",
+     "FYQ.4.D.1",
+     "FYQ.4.D.2",
+     "FYQ.4.D.3",
+     "FYQ.4.D.4",
+     "FYQ.4.E.1"
+    ]
+   },
+   {
+    "id": "3.3",
+    "ce": "3",
+    "texto": "Aplicar con rigor las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, como medio de asegurar la salud propia y colectiva, la conservación sostenible del medioambiente y el respeto por las instalaciones.",
+    "saberes": [
+     "FYQ.4.A.1",
+     "FYQ.4.A.2",
+     "FYQ.4.B.4",
+     "FYQ.4.C.1",
+     "FYQ.4.C.5",
+     "FYQ.4.D.1",
+     "FYQ.4.E.1",
+     "FYQ.4.E.2",
+     "FYQ.4.E.3"
+    ]
+   },
+   {
+    "id": "4.1",
+    "ce": "4",
+    "texto": "Utilizar de forma eficiente recursos variados, tradicionales y digitales, para mejorar el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, de forma rigurosa y respetuosa y analizando críticamente las aportaciones de cada participante.",
+    "saberes": [
+     "FYQ.4.A.2",
+     "FYQ.4.B.3",
+     "FYQ.4.B.4",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.5",
+     "FYQ.4.D.2",
+     "FYQ.4.D.6",
+     "FYQ.4.E.1",
+     "FYQ.4.E.2",
+     "FYQ.4.E.4"
+    ]
+   },
+   {
+    "id": "4.2",
+    "ce": "4",
+    "texto": "Trabajar de forma versátil con medios variados, tradicionales y digitales, en la consulta de información y la creación de contenidos, seleccionando y empleando con criterio las fuentes y herramientas más fiables y desechando las menos adecuadas para la mejora del aprendizaje propio y colectivo.",
+    "saberes": [
+     "FYQ.4.A.2",
+     "FYQ.4.A.4",
+     "FYQ.4.B.2",
+     "FYQ.4.B.4",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.5",
+     "FYQ.4.D.6",
+     "FYQ.4.E.1",
+     "FYQ.4.E.2"
+    ]
+   },
+   {
+    "id": "5.1",
+    "ce": "5",
+    "texto": "Establecer interacciones constructivas y coeducativas emprendiendo actividades de cooperación e iniciando el uso de las estrategias propias del trabajo colaborativo, como forma de construir un medio de trabajo eficiente en la ciencia.",
+    "saberes": [
+     "FYQ.4.A.1",
+     "FYQ.4.A.2",
+     "FYQ.4.B.3",
+     "FYQ.4.B.4",
+     "FYQ.4.B.7",
+     "FYQ.4.C.1",
+     "FYQ.4.C.5",
+     "FYQ.4.D.2",
+     "FYQ.4.D.5",
+     "FYQ.4.D.6",
+     "FYQ.4.E.2",
+     "FYQ.4.E.4"
+    ]
+   },
+   {
+    "id": "5.2",
+    "ce": "5",
+    "texto": "Emprender, de forma autónoma y de acuerdo a la metodología adecuada, proyectos científicos que involucren al alumnado en la mejora de la sociedad andaluza y global y que creen valor tanto para el individuo como para la comunidad.",
+    "saberes": [
+     "FYQ.4.A.1",
+     "FYQ.4.A.4",
+     "FYQ.4.B.4",
+     "FYQ.4.B.7",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.5",
+     "FYQ.4.D.2",
+     "FYQ.4.D.5",
+     "FYQ.4.D.6",
+     "FYQ.4.E.2",
+     "FYQ.4.E.3"
+    ]
+   },
+   {
+    "id": "6.1",
+    "ce": "6",
+    "texto": "Reconocer y valorar, a través del análisis histórico de los avances científicos logrados por mujeres y hombres y de situaciones y contextos actuales (líneas de investigación, instituciones científicas y hombres y mujeres en ellas, aplicaciones directas), que la ciencia es un proceso en permanente construcción y que esta tiene repercusiones e implicaciones importantes en la sociedad actual.",
+    "saberes": [
+     "FYQ.4.A.5",
+     "FYQ.4.B.2",
+     "FYQ.4.B.3",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.5",
+     "FYQ.4.D.2",
+     "FYQ.4.D.4",
+     "FYQ.4.D.6",
+     "FYQ.4.E.1",
+     "FYQ.4.E.2"
+    ]
+   },
+   {
+    "id": "6.2",
+    "ce": "6",
+    "texto": "Detectar las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad para entender la capacidad de la ciencia para darles solución sostenible a través de la implicación de toda la ciudadanía.",
+    "saberes": [
+     "FYQ.4.A.4",
+     "FYQ.4.A.5",
+     "FYQ.4.B.4",
+     "FYQ.4.C.1",
+     "FYQ.4.C.2",
+     "FYQ.4.C.3",
+     "FYQ.4.C.5",
+     "FYQ.4.D.1",
+     "FYQ.4.D.2",
+     "FYQ.4.D.6",
+     "FYQ.4.E.1",
+     "FYQ.4.E.2",
+     "FYQ.4.E.4"
+    ]
+   }
+  ],
+  "saberes": [
+   {
+    "id": "FYQ.4.A.1",
+    "texto": "Diseño del trabajo experimental y emprendimiento de proyectos de investigación para la resolución de problemas mediante el uso de la experimentación y el tratamiento del error, la indagación, la deducción, la búsqueda de evidencias o el razonamiento lógico-matemático para hacer inferencias válidas sobre la base de las observaciones y sacar conclusiones pertinentes y generales que vayan más allá de las condiciones experimentales para aplicarlas a nuevos escenarios. La investigación científica. La medida y su error. Análisis de datos experimentales.",
+    "bloque": "A"
+   },
+   {
+    "id": "FYQ.4.A.2",
+    "texto": "Empleo de diversos entornos y recursos de aprendizaje científico, como el laboratorio o los entornos virtuales, utilizando de forma correcta los materiales, sustancias y herramientas tecnológicas y atendiendo a las normas de uso de cada espacio para asegurar la conservación de la salud propia y comunitaria, la seguridad en redes y el respeto sostenible por el medioambiente. Proyecto de investigación sencillo.",
+    "bloque": "A"
+   },
+   {
+    "id": "FYQ.4.A.3",
+    "texto": "Uso del lenguaje científico, incluyendo el manejo adecuado de sistemas de unidades, la determinación de la ecuación de dimensiones de una fórmula sencilla, y herramientas matemáticas básicas, para conseguir una comunicación argumentada con diferentes entornos científicos y de aprendizaje. Las magnitudes. Ecuaciones dimensionales. El informe científico. Expresión de resultados de forma rigurosa en diferentes formatos.",
+    "bloque": "A"
+   },
+   {
+    "id": "FYQ.4.A.4",
+    "texto": "Interpretación y producción de información científica en diferentes formatos y a partir de diferentes medios para desarrollar un criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria. Utilización de herramientas tecnológicas en el entorno científico. Selección, comprensión e interpretación de la información relevante de un texto de divulgación científica.",
+    "bloque": "A"
+   },
+   {
+    "id": "FYQ.4.A.5",
+    "texto": "Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química para el avance y la mejora de la sociedad.",
+    "bloque": "A"
+   },
+   {
+    "id": "FYQ.4.B.1",
+    "texto": "Realización de problemas de variada naturaleza sobre las propiedades fisicoquímicas de los sistemas materiales más comunes, en función de la naturaleza del enlace químico y de las fuerzas intermoleculares, incluyendo disoluciones y sistemas gaseosos, para la resolución de problemas relacionados con situaciones cotidianas diversas.",
+    "bloque": "B"
+   },
+   {
+    "id": "FYQ.4.B.2",
+    "texto": "Reconocimiento de los principales modelos atómicos clásicos y cuánticos y la descripción de las partículas subatómicas de los constituyentes de los átomos estableciendo su relación con los avances de la física y de la química más relevantes de la historia reciente. Estructura electrónica de los átomos.",
+    "bloque": "B"
+   },
+   {
+    "id": "FYQ.4.B.3",
+    "texto": "Relación, a partir de su configuración electrónica, de la distribución de los elementos en la Tabla Periódica con sus propiedades fisicoquímicas más importantes, agrupándolos por familias, para encontrar generalidades.",
+    "bloque": "B"
+   },
+   {
+    "id": "FYQ.4.B.4",
+    "texto": "Valoración de la utilidad de los compuestos químicos a partir de sus propiedades en relación con cómo se combinan los átomos, a la naturaleza iónica, covalente o metálica del enlace químico y a las fuerzas intermoleculares, como forma de reconocer la importancia de la química en otros campos como la ingeniería, la biología o el deporte.",
+    "bloque": "B"
+   },
+   {
+    "id": "FYQ.4.B.5",
+    "texto": "Cuantificación de la cantidad de materia de sistemas de diferente naturaleza en los términos generales del lenguaje científico, aplicación de la constante del número de Avogadro y reconocimiento del mol como la unidad de la cantidad de materia en el Sistema Internacional de Unidades para manejar con soltura las diferentes formas de medida y expresión de la misma en el entorno científico.",
+    "bloque": "B"
+   },
+   {
+    "id": "FYQ.4.B.6",
+    "texto": "Utilización e interpretación adecuada de la formulación y nomenclatura de compuestos químicos inorgánicos ternarios mediante las reglas de la IUPAC para contribuir a un lenguaje científico común.",
+    "bloque": "B"
+   },
+   {
+    "id": "FYQ.4.B.7",
+    "texto": "Introducción a la formulación y nomenclatura de los compuestos orgánicos mediante las reglas de la IUPAC como base para reconocer y representar los hidrocarburos sencillos y los grupos funcionales de alcoholes, aldehídos, cetonas, ácidos carboxílicos, ésteres y aminas para entender la gran variedad de compuestos del entorno basados en el carbono, su importancia biológica, sus múltiples usos y sus aplicaciones de especial interés.",
+    "bloque": "B"
+   },
+   {
+    "id": "FYQ.4.C.1",
+    "texto": "Formulación y comprobación de hipótesis sobre las distintas formas de energía, y sus aplicaciones a partir de sus propiedades y del principio de conservación, como base para la experimentación y la resolución de problemas relacionados con la energía mecánica, con o sin fuerza de rozamiento, en situaciones cotidianas que les permita asumir el papel que esta juega en el avance de la investigación científica.",
+    "bloque": "C"
+   },
+   {
+    "id": "FYQ.4.C.2",
+    "texto": "Reconocimiento cualitativo y cuantitativo de los distintos procesos de transferencia de energía, de la velocidad a la que transcurren y de sus efectos en los cuerpos, especialmente los cambios de estado y la dilatación, en los que están implicados fuerzas o diferencias de temperatura, como base de la resolución de problemas cotidianos. La luz y el sonido como ondas que transfieren energía. Utilización de la energía del Sol como fuente de energía limpia y renovable.",
+    "bloque": "C"
+   },
+   {
+    "id": "FYQ.4.C.3",
+    "texto": "Reconocimiento cualitativo y cuantitativo de que el calor y el trabajo son dos formas de transferencia de energía para identificar los diversos contextos en que se producen y valorar su importancia en situaciones de la vida cotidiana.",
+    "bloque": "C"
+   },
+   {
+    "id": "FYQ.4.C.4",
+    "texto": "Aplicación del concepto de equilibrio térmico al cálculo del valor de la energía transferida entre cuerpos a distinta temperatura y al valor de la temperatura de equilibrio para resolver problemas sencillos en situaciones de la vida cotidiana.",
+    "bloque": "C"
+   },
+   {
+    "id": "FYQ.4.C.5",
+    "texto": "Estimación de valores de energía y consumos energéticos en situaciones cotidianas mediante la aplicación de conocimientos, la búsqueda de información contrastada, la experimentación y el razonamiento científico para debatir y comprender la importancia de la energía en la sociedad, su producción y su uso responsable; así como la importancia histórica y actual de las máquinas térmicas.",
+    "bloque": "C"
+   },
+   {
+    "id": "FYQ.4.D.1",
+    "texto": "Predicción y comprobación, utilizando la experimentación y el razonamiento lógico-matemático, de las principales magnitudes, ecuaciones y gráficas que describen el movimiento de un cuerpo, tanto rectilíneo como circular, para relacionarlo con situaciones cotidianas y la mejora de la calidad de vida.",
+    "bloque": "D"
+   },
+   {
+    "id": "FYQ.4.D.2",
+    "texto": "Aplicación de las Leyes de Newton y reconocimiento de la fuerza como agente de cambios en los cuerpos, como principio fundamental de la Física que se aplica a otros campos como el diseño, el deporte o la ingeniería.",
+    "bloque": "D"
+   },
+   {
+    "id": "FYQ.4.D.3",
+    "texto": "Uso del álgebra vectorial básica para la realización gráfica y numérica de operaciones con fuerzas y su aplicación a la resolución de problemas relacionados con sistemas sometidos a conjuntos de fuerzas y valoración de su importancia en situaciones cotidianas.",
+    "bloque": "D"
+   },
+   {
+    "id": "FYQ.4.D.4",
+    "texto": "Aplicación de la Ley de Gravitación Universal en diferentes contextos, como la caída de los cuerpos y el movimiento orbital, para interpretar y explicar situaciones cotidianas.",
+    "bloque": "D"
+   },
+   {
+    "id": "FYQ.4.D.5",
+    "texto": "Identificación y manejo de las principales fuerzas del entorno cotidiano, como el peso, la normal, el rozamiento, la tensión o el empuje, y su uso en la explicación de fenómenos físicos en distintos escenarios.",
+    "bloque": "D"
+   },
+   {
+    "id": "FYQ.4.D.6",
+    "texto": "Valoración de los efectos de las fuerzas aplicadas sobre superficies que afectan a medios líquidos o gaseosos, especialmente del concepto de presión, para comprender las aplicaciones derivadas de sus efectos.",
+    "bloque": "D"
+   },
+   {
+    "id": "FYQ.4.E.1",
+    "texto": "Utilización de la información contenida en una ecuación química ajustada y de las leyes más relevantes de las reacciones químicas para hacer con ellas predicciones cualitativas y cuantitativas por métodos experimentales y numéricos, y relacionarlo con los procesos fisicoquímicos de la industria, el medioambiente y la sociedad.",
+    "bloque": "E"
+   },
+   {
+    "id": "FYQ.4.E.2",
+    "texto": "Descripción cualitativa de reacciones químicas del entorno cotidiano, incluyendo las combustiones, las neutralizaciones y los procesos electroquímicos, comprobando experimentalmente algunos de sus parámetros, para hacer una valoración de sus implicaciones en la tecnología, la sociedad o el medioambiente y de su especial importancia económica y social en Andalucía (el hidrógeno verde, los combustibles fósiles, la metalurgia y electrólisis del cobre).",
+    "bloque": "E"
+   },
+   {
+    "id": "FYQ.4.E.3",
+    "texto": "Aplicación de la Teoría de Arrhenius al estudio de las propiedades de los ácidos y bases, los indicadores y la escala de pH para describir su comportamiento químico y sus aplicaciones en situaciones de la vida cotidiana.",
+    "bloque": "E"
+   },
+   {
+    "id": "FYQ.4.E.4",
+    "texto": "Relación de las variables termodinámicas y cinéticas en las reacciones químicas, aplicando modelos como la teoría de colisiones, para explicar el mecanismo de una reacción química, su velocidad y energía, a partir de la reordenación de los átomos, así como la ley de conservación de la masa y realizar predicciones aplicadas a los procesos cotidianos más importantes.",
+    "bloque": "E"
+   }
+  ]
+ },
+ "1bach-fyq": {
+  "codigo": "FISQ.1",
+  "bloques": {
+   "A": "Enlace químico y estructura de la materia",
+   "B": "Reacciones químicas",
+   "C": "Química orgánica",
+   "D": "Cinemática",
+   "E": "Estática y dinámica",
+   "F": "Energía"
+  },
+  "competencias": [
+   {
+    "id": "1",
+    "texto": "Resolver problemas y situaciones relacionados con la Física y la Química, aplicando las leyes y teorías científicas adecuadas, para comprender y explicar los fenómenos naturales y evidenciar el papel de estas ciencias en la mejora del bienestar común y en la realidad cotidiana.",
+    "descriptores": [
+     "STEM1",
+     "STEM2",
+     "STEM5",
+     "CPSAA1.2"
+    ]
+   },
+   {
+    "id": "2",
+    "texto": "Razonar con solvencia, usando el pensamiento científico y las destrezas relacionadas con el trabajo de la ciencia, para aplicarlos a la observación de la naturaleza y el entorno, a la formulación de preguntas e hipótesis y a la validación de las mismas a través de la experimentación, la indagación y la búsqueda de evidencias.",
+    "descriptores": [
+     "STEM1",
+     "STEM2",
+     "CPSAA4",
+     "CE1"
+    ]
+   },
+   {
+    "id": "3",
+    "texto": "Manejar con propiedad y solvencia el flujo de información en los diferentes registros de comunicación de la ciencia como la nomenclatura de compuestos químicos, el uso del lenguaje matemático, el uso correcto de las unidades de medida, la seguridad en el trabajo experimental, para la producción e interpretación de información en diferentes formatos y a partir de fuentes diversas.",
+    "descriptores": [
+     "CCL1",
+     "CCL5",
+     "STEM4",
+     "CD2"
+    ]
+   },
+   {
+    "id": "4",
+    "texto": "Utilizar de forma autónoma, crítica y eficiente plataformas digitales y recursos variados, tanto para el trabajo individual como en equipo, consultando y seleccionando información científica veraz, creando materiales en diversos formatos y comunicando de manera efectiva en diferentes entornos de aprendizaje, para fomentar la creatividad, el desarrollo personal y el aprendizaje individual y social.",
+    "descriptores": [
+     "STEM3",
+     "CD1",
+     "CD3",
+     "CPSAA3.2",
+     "CE2"
+    ]
+   },
+   {
+    "id": "5",
+    "texto": "Trabajar de forma colaborativa en equipos diversos, aplicando habilidades de coordinación, comunicación, emprendimiento y reparto equilibrado de responsabilidades, para predecir las consecuencias de los avances científicos y su influencia sobre la salud propia y comunitaria y sobre el desarrollo medioambiental sostenible.",
+    "descriptores": [
+     "STEM3",
+     "STEM5",
+     "CPSAA3.1",
+     "CPSAA3.2"
+    ]
+   },
+   {
+    "id": "6",
+    "texto": "Participar de forma activa en la construcción colectiva y evolutiva del conocimiento científico, en su entorno cotidiano y cercano, para convertirse en agentes activos de la difusión del pensamiento científico, la aproximación escéptica a la información científica y tecnológica y la puesta en valor de la preservación del medioambiente y la salud pública, el desarrollo económico y la búsqueda de una sociedad igualitaria.",
+    "descriptores": [
+     "STEM3",
+     "STEM4",
+     "STEM5",
+     "CPSAA5",
+     "CE2"
+    ]
+   }
+  ],
+  "criterios": [
+   {
+    "id": "1.1",
+    "ce": "1",
+    "texto": "Aplicar las leyes y teorías científicas en el análisis de fenómenos fisicoquímicos cotidianos, comprendiendo las causas que los producen y explicándolas utilizando diversidad de soportes y medios de comunicación.",
+    "saberes": [
+     "FISQ.1.A.2",
+     "FISQ.1.A.3",
+     "FISQ.1.E.1",
+     "FISQ.1.F.1"
+    ]
+   },
+   {
+    "id": "1.2",
+    "ce": "1",
+    "texto": "Resolver problemas fisicoquímicos planteados a partir de situaciones cotidianas, aplicando las leyes y teorías científicas para encontrar y argumentar las soluciones, expresando adecuadamente los resultados.",
+    "saberes": [
+     "FISQ.1.B.1",
+     "FISQ.1.B.3",
+     "FISQ.1.D.1",
+     "FISQ.1.E.3",
+     "FISQ.1.F.2",
+     "FISQ.1.F.3"
+    ]
+   },
+   {
+    "id": "1.3",
+    "ce": "1",
+    "texto": "Identificar situaciones problemáticas en el entorno cotidiano, emprender iniciativas y buscar soluciones sostenibles desde la Física y la Química, analizando críticamente el impacto producido en la sociedad y el medioambiente.",
+    "saberes": [
+     "FISQ.1.B.2",
+     "FISQ.1.F.2",
+     "FISQ.1.F.3"
+    ]
+   },
+   {
+    "id": "2.1",
+    "ce": "2",
+    "texto": "Formular y verificar hipótesis como respuestas a diferentes problemas y observaciones, manejando con soltura el trabajo experimental, la indagación, la búsqueda de evidencias y el razonamiento lógico-matemático.",
+    "saberes": [
+     "FISQ.1.D.3",
+     "FISQ.1.E.1",
+     "FISQ.1.F.1",
+     "FISQ.1.F.2"
+    ]
+   },
+   {
+    "id": "2.2",
+    "ce": "2",
+    "texto": "Utilizar diferentes métodos para encontrar la respuesta a una sola cuestión u observación, cotejando los resultados obtenidos por diferentes métodos y asegurándose así de su coherencia y fiabilidad.",
+    "saberes": [
+     "FISQ.1.A.3",
+     "FISQ.1.D.2",
+     "FISQ.1.E.1"
+    ]
+   },
+   {
+    "id": "2.3",
+    "ce": "2",
+    "texto": "Integrar las leyes y teorías científicas conocidas en el desarrollo del procedimiento de la validación de las hipótesis formuladas, aplicando relaciones cualitativas y cuantitativas entre las diferentes variables, de manera que el proceso sea más fiable y coherente con el conocimiento científico adquirido.",
+    "saberes": [
+     "FISQ.1.B.1",
+     "FISQ.1.D.1",
+     "FISQ.1.E.1",
+     "FISQ.1.F.1"
+    ]
+   },
+   {
+    "id": "3.1",
+    "ce": "3",
+    "texto": "Utilizar y relacionar de manera rigurosa diferentes sistemas de unidades, empleando correctamente su notación y sus equivalencias, haciendo posible una comunicación efectiva con toda la comunidad científica.",
+    "saberes": [
+     "FISQ.1.B.1",
+     "FISQ.1.B.3",
+     "FISQ.1.D.1",
+     "FISQ.1.D.2"
+    ]
+   },
+   {
+    "id": "3.2",
+    "ce": "3",
+    "texto": "Nombrar y formular correctamente sustancias simples, iones y compuestos químicos inorgánicos y orgánicos utilizando las normas de la IUPAC, como parte de un lenguaje integrador y universal para toda la comunidad científica.",
+    "saberes": [
+     "FISQ.1.A.4",
+     "FISQ.1.C.2"
+    ]
+   },
+   {
+    "id": "3.3",
+    "ce": "3",
+    "texto": "Emplear diferentes formatos para interpretar y expresar información relativa a un proceso fisicoquímico concreto, relacionando entre sí la información que cada uno de ellos contiene y extrayendo de él lo más relevante durante la resolución de un problema.",
+    "saberes": [
+     "FISQ.1.D.1",
+     "FISQ.1.E.2",
+     "FISQ.1.F.2"
+    ]
+   },
+   {
+    "id": "3.4",
+    "ce": "3",
+    "texto": "Poner en práctica los conocimientos adquiridos en la experimentación científica en laboratorio o campo, incluyendo el conocimiento de sus materiales y su normativa básica de uso, así como de las normas de seguridad propias de estos espacios, y comprendiendo la importancia en el progreso científico y emprendedor de que la experimentación sea segura, sin comprometer la integridad física propia ni colectiva.",
+    "saberes": [
+     "FISQ.1.B.4",
+     "FISQ.1.D.1",
+     "FISQ.1.F.3"
+    ]
+   },
+   {
+    "id": "4.1",
+    "ce": "4",
+    "texto": "Interactuar con otros miembros de la comunidad educativa a través de diferentes entornos de aprendizaje, reales y virtuales, utilizando de forma autónoma y eficiente recursos variados, tradicionales y digitales, con rigor y respeto y analizando críticamente las aportaciones de todo el mundo.",
+    "saberes": [
+     "FISQ.1.A.1",
+     "FISQ.1.B.2",
+     "FISQ.1.B.4"
+    ]
+   },
+   {
+    "id": "4.2",
+    "ce": "4",
+    "texto": "Trabajar de forma autónoma y versátil, individualmente y en equipo, en la consulta de información y la creación de contenidos, utilizando con criterio las fuentes y herramientas más fiables, y desechando las menos adecuadas, mejorando así el aprendizaje propio y colectivo.",
+    "saberes": [
+     "FISQ.1.A.1",
+     "FISQ.1.B.2",
+     "FISQ.1.B.4"
+    ]
+   },
+   {
+    "id": "5.1",
+    "ce": "5",
+    "texto": "Participar de manera activa en la construcción del conocimiento científico, evidenciando la presencia de la interacción, la cooperación y la evaluación entre iguales, mejorando el cuestionamiento, la reflexión y el debate al alcanzar el consenso en la resolución de un problema o situación de aprendizaje.",
+    "saberes": [
+     "FISQ.1.A.1",
+     "FISQ.1.B.2",
+     "FISQ.1.B.4"
+    ]
+   },
+   {
+    "id": "5.2",
+    "ce": "5",
+    "texto": "Construir y producir conocimientos a través del trabajo colectivo, además de explorar alternativas para superar la asimilación de conocimientos ya elaborados y encontrando momentos para el análisis, la discusión y la síntesis, obteniendo como resultado la elaboración de productos representados en informes, pósteres, presentaciones, artículos, etc.",
+    "saberes": [
+     "FISQ.1.A.1",
+     "FISQ.1.B.2",
+     "FISQ.1.B.4"
+    ]
+   },
+   {
+    "id": "5.3",
+    "ce": "5",
+    "texto": "Debatir, de manera informada y argumentada, sobre las diferentes cuestiones medioambientales, sociales y éticas relacionadas con el desarrollo de las ciencias, alcanzando un consenso sobre las consecuencias de estos avances y proponiendo soluciones creativas en común a las cuestiones planteadas.",
+    "saberes": [
+     "FISQ.1.B.2",
+     "FISQ.1.B.4",
+     "FISQ.1.C.1",
+     "FISQ.1.F.1"
+    ]
+   },
+   {
+    "id": "6.1",
+    "ce": "6",
+    "texto": "Identificar y argumentar científicamente las repercusiones de las acciones que el alumnado emprende en su vida cotidiana, analizando cómo mejorarlas como forma de participar activamente en la construcción de una sociedad mejor.",
+    "saberes": [
+     "FISQ.1.B.2",
+     "FISQ.1.C.1",
+     "FISQ.1.D.1",
+     "FISQ.1.F.1"
+    ]
+   },
+   {
+    "id": "6.2",
+    "ce": "6",
+    "texto": "Detectar las necesidades de la sociedad sobre las que aplicar los conocimientos científicos adecuados que ayuden a mejorarla, incidiendo especialmente en aspectos importantes como la resolución de los grandes retos ambientales, el desarrollo sostenible y la promoción de la salud.",
+    "saberes": [
+     "FISQ.1.B.4",
+     "FISQ.1.D.1",
+     "FISQ.1.F.1"
+    ]
+   }
+  ],
+  "saberes": [
+   {
+    "id": "FISQ.1.A.1",
+    "texto": "Desarrollo de la tabla periódica: contribuciones históricas a su elaboración actual e importancia como herramienta predictiva de las propiedades de los elementos. Primeros intentos de clasificación de los elementos químicos: las triadas de Döbereiner y las octavas de Newlands, entre otros. Clasificaciones periódicas de Mendeleiev y Meyer. La tabla periódica actual.",
+    "bloque": "A"
+   },
+   {
+    "id": "FISQ.1.A.2",
+    "texto": "Estructura electrónica de los átomos: explicación de la posición de un elemento en la tabla periódica y de la variación en las propiedades de los elementos químicos de cada grupo y periodo. Los espectros atómicos y la estructura electrónica de los átomos. La configuración electrónica y el sistema periódico. Propiedades periódicas de los elementos químicos: radio atómico, energía de ionización y afinidad electrónica.",
+    "bloque": "A"
+   },
+   {
+    "id": "FISQ.1.A.3",
+    "texto": "Teorías sobre la estabilidad de los átomos e iones: predicción de la formación de enlaces entre los elementos, representación de estos y deducción de cuáles son las propiedades de las sustancias químicas. Comprobación a través de la observación y la experimentación. El enlace covalente: estructuras de Lewis para el enlace covalente. La polaridad de las moléculas. Fuerzas intermoleculares. Estructura y propiedades de las sustancias con enlace covalente: sustancias moleculares y redes covalentes. El enlace iónico. Cristales iónicos. Propiedades de los compuestos iónicos. El enlace metálico. Estructura y propiedades. Propiedades de las sustancias con enlace metálico.",
+    "bloque": "A"
+   },
+   {
+    "id": "FISQ.1.A.4",
+    "texto": "Formulación y nomenclatura de sustancias simples, iones y compuestos químicos inorgánicos (normas establecidas por la IUPAC): composición y las aplicaciones que tienen en la vida cotidiana.",
+    "bloque": "A"
+   },
+   {
+    "id": "FISQ.1.B.1",
+    "texto": "Leyes fundamentales de la Química: relaciones estequiométricas en las reacciones químicas y en la composición de los compuestos. Resolución de cuestiones cuantitativas relacionadas con la Química en la vida cotidiana. Ley de Lavoisier de conservación de la masa, ley de Proust de las proporciones definidas y ley de Dalton de las proporciones múltiples. Composición centesimal de un compuesto. Cálculos estequiométricos en las reacciones químicas. Riqueza de un reactivo. Rendimiento de una reacción. Reactivo limitante y reactivo en exceso.",
+    "bloque": "B"
+   },
+   {
+    "id": "FISQ.1.B.2",
+    "texto": "Clasificación de las reacciones químicas: relaciones que existen entre la química y aspectos importantes de la sociedad actual como, por ejemplo, la conservación del medioambiente o el desarrollo de fármacos. Reacciones exotérmicas y endotérmicas. Reacciones de síntesis, sustitución, doble sustitución, descomposición y combustión. Observación de distintos tipos de reacciones y comprobación de su estequiometría. Importancia de las reacciones de combustión y su relación con la sostenibilidad y medio ambiente. Importancia de la industria química en la sociedad actual.",
+    "bloque": "B"
+   },
+   {
+    "id": "FISQ.1.B.3",
+    "texto": "Cálculo de cantidades de materia en sistemas fisicoquímicos concretos, como gases ideales o disoluciones y sus propiedades: variables mesurables propias del estado de los mismos en situaciones de la vida cotidiana. Constante de Avogrado. Concepto de mol, masa atómica, masa molecular y masa fórmula. Masa molar. Leyes de los gases ideales. Volumen molar. Condiciones normales o estándar de un gas. Ley de Dalton de las presiones parciales. Concentración de una disolución: concentración en masa, molaridad y fracción molar.",
+    "bloque": "B"
+   },
+   {
+    "id": "FISQ.1.B.4",
+    "texto": "Estequiometría y termoquímica de las reacciones químicas: aplicaciones en los procesos industriales más significativos de la ingeniería química. Los sistemas termodinámicos en Química. Variables de estado. Equilibrio térmico y temperatura. Procesos a volumen y presión constantes. Concepto de Entalpía. La ecuación termoquímica y los diagramas de entalpía. Determinación experimental de la entalpía de reacción. Entalpías de combustión, formación y enlace. La ley de Hess.",
+    "bloque": "B"
+   },
+   {
+    "id": "FISQ.1.C.1",
+    "texto": "Propiedades Físicas y Químicas generales de los compuestos orgánicos a partir de las estructuras químicas de sus grupos funcionales: generalidades en las diferentes series homólogas y aplicaciones en el mundo real. Características del átomo de carbono. Enlaces sencillos, dobles y triples. Grupo funcional y serie homóloga. Propiedades físicas y químicas generales de los hidrocarburos, los compuestos oxigenados y los nitrogenados.",
+    "bloque": "C"
+   },
+   {
+    "id": "FISQ.1.C.2",
+    "texto": "Reglas de la IUPAC para formular y nombrar correctamente algunos compuestos orgánicos mono y polifuncionales (hidrocarburos, compuestos oxigenados y compuestos nitrogenados).",
+    "bloque": "C"
+   },
+   {
+    "id": "FISQ.1.D.1",
+    "texto": "Variables cinemáticas en función del tiempo en los distintos movimientos que puede tener un objeto, con o sin fuerzas externas: resolución de situaciones reales relacionadas con la Física y el entorno cotidiano. Posición, desplazamiento, velocidad media e instantánea, aceleración, componentes intrínsecas de la aceleración. Carácter vectorial de estas magnitudes.",
+    "bloque": "D"
+   },
+   {
+    "id": "FISQ.1.D.2",
+    "texto": "Variables que influyen en un movimiento rectilíneo y circular: magnitudes y unidades empleadas. Movimientos cotidianos que presentan estos tipos de trayectoria. Clasificación de los movimientos en función del tipo de trayectorias y de las composiciones intrínsecas de la aceleración. Estudio y elaboración de gráficas de movimientos a partir de observaciones experimentales y/o simulaciones interactivas. Estudio de los movimientos rectilíneo y uniforme, rectilíneo uniformemente acelerado, circular uniforme y circular uniformemente acelerado.",
+    "bloque": "D"
+   },
+   {
+    "id": "FISQ.1.D.3",
+    "texto": "Relación de la trayectoria de un movimiento compuesto con las magnitudes que lo describen. Relatividad de Galileo. Composición de movimientos: tiro horizontal y tiro oblicuo.",
+    "bloque": "D"
+   },
+   {
+    "id": "FISQ.1.E.1",
+    "texto": "Predicción, a partir de la composición vectorial, del comportamiento estático o dinámico de una partícula y un sólido rígido bajo la acción de un par de fuerzas. Composición vectorial de un sistema de fuerzas. Fuerza resultante.",
+    "bloque": "E"
+   },
+   {
+    "id": "FISQ.1.E.2",
+    "texto": "Relación de la mecánica vectorial aplicada sobre una partícula o un sólido rígido con su estado de reposo o de movimiento: aplicaciones estáticas o dinámicas de la Física en otros campos, como la ingeniería o el deporte. El centro de gravedad en el cuerpo humano y su relación con el equilibrio en la práctica deportiva. El centro de gravedad en una estructura y su relación con la estabilidad.",
+    "bloque": "E"
+   },
+   {
+    "id": "FISQ.1.E.3",
+    "texto": "Interpretación de las leyes de la dinámica en términos de magnitudes como el momento lineal y el impulso mecánico: aplicaciones en el mundo real. Momento lineal e impulso mecánico. Relación entre ambas magnitudes. Conservación del momento lineal. Reformulación de las leyes de la dinámica en función del concepto de momento lineal.",
+    "bloque": "E"
+   },
+   {
+    "id": "FISQ.1.F.1",
+    "texto": "Conceptos de trabajo y potencia: elaboración de hipótesis sobre el consumo energético de sistemas mecánicos o eléctricos del entorno cotidiano y su rendimiento, verificándolas experimentalmente, mediante simulaciones o a partir del razonamiento lógico-matemático. El trabajo como transferencia de energía entre los cuerpos: trabajo de una fuerza constante, interpretación gráfica del trabajo de una fuerza variable.",
+    "bloque": "F"
+   },
+   {
+    "id": "FISQ.1.F.2",
+    "texto": "Energía potencial y energía cinética de un sistema sencillo: aplicación a la conservación de la energía mecánica en sistemas conservativos y no conservativos y al estudio de las causas que producen el movimiento de los objetos en el mundo real. Energía cinética. Teorema del trabajo-energía. Fuerzas conservativas. Energía potencial: gravitatoria y elástica. La fuerza de rozamiento: una fuerza no conservativa. Principio de conservación de la energía mecánica en sistemas conservativos y no conservativos.",
+    "bloque": "F"
+   },
+   {
+    "id": "FISQ.1.F.3",
+    "texto": "Variables termodinámicas de un sistema en función de las condiciones: determinación de las variaciones de temperatura que experimenta y las transferencias de energía que se producen con su entorno. El calor como mecanismo de transferencia de energía entre dos cuerpos. Energía interna de un sistema. Primer principio de la termodinámica. Clasificación de los procesos termodinámicos. Conservación y degradación de la energía. Segundo principio de la termodinámica.",
+    "bloque": "F"
+   }
+  ]
+ },
+ "2bach-quim": {
+  "codigo": "QUIM.2",
+  "bloques": {
+   "A": "Enlace químico y estructura de la materia",
+   "A.1": "Espectros atómicos",
+   "A.2": "Principios cuánticos de la estructura atómica",
+   "A.3": "Tabla periódica y propiedades de los átomos",
+   "A.4": "Enlace químico y fuerzas intermoleculares",
+   "B": "Reacciones químicas",
+   "B.1": "Termodinámica química",
+   "B.2": "Cinética química",
+   "B.3": "Equilibrio químico",
+   "B.4": "Reacciones ácido-base",
+   "B.5": "Reacciones redox",
+   "C": "Química orgánica",
+   "C.1": "Isomería",
+   "C.2": "Reactividad orgánica",
+   "C.3": "Polímeros"
+  },
+  "competencias": [
+   {
+    "id": "1",
+    "texto": "Comprender, describir y aplicar los fundamentos de los procesos químicos más importantes, atendiendo a su base experimental y a los fenómenos que describen, para reconocer el papel relevante de la Química en el desarrollo de la sociedad.",
+    "descriptores": [
+     "STEM1",
+     "STEM2",
+     "STEM3",
+     "CE1"
+    ]
+   },
+   {
+    "id": "2",
+    "texto": "Adoptar los modelos y leyes de la Química aceptados como base de estudio de las propiedades de los sistemas materiales, para inferir soluciones generales a los problemas cotidianos relacionados con las aplicaciones prácticas de la Química y sus repercusiones en el medioambiente.",
+    "descriptores": [
+     "CCL2",
+     "STEM2",
+     "STEM5",
+     "CD5",
+     "CE1"
+    ]
+   },
+   {
+    "id": "3",
+    "texto": "Utilizar con corrección los códigos del lenguaje químico (nomenclatura química, unidades, ecuaciones, etc.), aplicando sus reglas específicas, para emplearlos como base de una comunicación adecuada entre diferentes comunidades científicas y como herramienta fundamental en la investigación de esta ciencia.",
+    "descriptores": [
+     "CCL1",
+     "CCL5",
+     "STEM4",
+     "CPSAA4",
+     "CE3"
+    ]
+   },
+   {
+    "id": "4",
+    "texto": "Reconocer la importancia del uso responsable de los productos y procesos químicos, elaborando argumentos informados sobre la influencia positiva que la Química tiene sobre la sociedad actual, para contribuir a superar las connotaciones negativas que en multitud de ocasiones se atribuyen al término «químico».",
+    "descriptores": [
+     "STEM1",
+     "STEM5",
+     "CPSAA5",
+     "CE2"
+    ]
+   },
+   {
+    "id": "5",
+    "texto": "Aplicar técnicas de trabajo propias de las ciencias experimentales y el razonamiento lógico-matemático en la resolución de problemas de química y en la interpretación de situaciones relacionadas, valorando la importancia de la cooperación, para poner en valor el papel de la Química en una sociedad basada en valores éticos y sostenibles.",
+    "descriptores": [
+     "STEM1",
+     "STEM2",
+     "STEM3",
+     "CD1",
+     "CD2",
+     "CD3",
+     "CD5"
+    ]
+   },
+   {
+    "id": "6",
+    "texto": "Reconocer y analizar la Química como un área de conocimiento multidisciplinar y versátil, poniendo de manifiesto las relaciones con otras ciencias y campos de conocimiento, para realizar a través de ella una aproximación holística al conocimiento científico y global.",
+    "descriptores": [
+     "STEM4",
+     "CPSAA3.2",
+     "CC4"
+    ]
+   }
+  ],
+  "criterios": [
+   {
+    "id": "1.1",
+    "ce": "1",
+    "texto": "Reconocer la importancia de la Química y sus conexiones con otras áreas en el desarrollo de la sociedad, el progreso de la ciencia, la tecnología, la economía y el desarrollo y sostenible respetuoso con el medioambiente, identificando los avances en el campo de la Química que han sido fundamentales en estos aspectos.",
+    "saberes": [
+     "QUIM.2.B.4.5",
+     "QUIM.2.B.4.6"
+    ]
+   },
+   {
+    "id": "1.2",
+    "ce": "1",
+    "texto": "Describir los principales procesos químicos que suceden en el entorno y las propiedades de los sistemas materiales a partir de los conocimientos, destrezas y actitudes propios de las distintas disciplinas de la Química.",
+    "saberes": [
+     "QUIM.2.A.3.3",
+     "QUIM.2.B.4.4",
+     "QUIM.2.B.5.1"
+    ]
+   },
+   {
+    "id": "1.3",
+    "ce": "1",
+    "texto": "Reconocer la naturaleza experimental e interdisciplinar de la Química y su influencia en la investigación científica y en los ámbitos económico y laboral actuales, considerando los hechos empíricos y sus aplicaciones en otros campos del conocimiento y la actividad humana.",
+    "saberes": [
+     "QUIM.2.A.3.1",
+     "QUIM.2.A.3.2",
+     "QUIM.2.A.4.3",
+     "QUIM.2.B.2.3",
+     "QUIM.2.B.3.3"
+    ]
+   },
+   {
+    "id": "2.1",
+    "ce": "2",
+    "texto": "Relacionar los principios de la Química con los principales problemas de la actualidad asociados al desarrollo de la ciencia y la tecnología, analizando cómo se comunican a través de los medios de comunicación o son observados en la experiencia cotidiana.",
+    "saberes": [
+     "QUIM.2.B.2.2"
+    ]
+   },
+   {
+    "id": "2.2",
+    "ce": "2",
+    "texto": "Reconocer y comunicar que las bases de la Química constituyen un cuerpo de conocimiento imprescindible en un marco contextual de estudio y discusión de cuestiones significativas en los ámbitos social, económico, político y ético, identificando la presencia e influencia de estas bases en dichos ámbitos.",
+    "saberes": [
+     "QUIM.2.B.5.5"
+    ]
+   },
+   {
+    "id": "2.3",
+    "ce": "2",
+    "texto": "Aplicar de manera informada, coherente y razonada los modelos y leyes de la Química, explicando y prediciendo las consecuencias de experimentos, fenómenos naturales, procesos industriales y descubrimientos científicos.",
+    "saberes": [
+     "QUIM.2.A.4.4",
+     "QUIM.2.B.2.1",
+     "QUIM.2.B.5.3",
+     "QUIM.2.B.5.4"
+    ]
+   },
+   {
+    "id": "3.1",
+    "ce": "3",
+    "texto": "Utilizar correctamente las normas de nomenclatura de la IUPAC como base de un lenguaje universal para la Química que permita una comunicación efectiva en toda la comunidad científica, aplicando dichas normas al reconocimiento y escritura de fórmulas y nombres de diferentes especies químicas.",
+    "saberes": [
+     "QUIM.2.A.3.4",
+     "QUIM.2.B.5.3",
+     "QUIM.2.C.1.1"
+    ]
+   },
+   {
+    "id": "3.2",
+    "ce": "3",
+    "texto": "Emplear con rigor herramientas matemáticas para apoyar el desarrollo del pensamiento científico que se alcanza con el estudio de la Química, aplicando estas herramientas en la resolución de problemas usando ecuaciones, unidades, operaciones, etc.",
+    "saberes": [
+     "QUIM.2.B.3.2",
+     "QUIM.2.B.5.2"
+    ]
+   },
+   {
+    "id": "3.3",
+    "ce": "3",
+    "texto": "Practicar y hacer respetar las normas de seguridad relacionadas con la manipulación de sustancias químicas en el laboratorio y en otros entornos, así como los procedimientos para la correcta gestión y eliminación de los residuos, utilizando correctamente los códigos de comunicación característicos de la Química.",
+    "saberes": [
+     "QUIM.2.B.4.5",
+     "QUIM.2.C.3.1"
+    ]
+   },
+   {
+    "id": "4.1",
+    "ce": "4",
+    "texto": "Analizar la composición química de los sistemas materiales que se encuentran en el entorno más próximo, en el medio natural y en el entorno industrial y tecnológico, demostrando que sus propiedades, aplicaciones y beneficios están basados en los principios de la Química.",
+    "saberes": [
+     "QUIM.2.A.4.1",
+     "QUIM.2.B.4.1",
+     "QUIM.2.B.4.2"
+    ]
+   },
+   {
+    "id": "4.2",
+    "ce": "4",
+    "texto": "Argumentar de manera informada, aplicando las teorías y leyes de la Química, que los efectos negativos de determinadas sustancias en el ambiente y en la salud se deben al mal uso que se hace de esos productos o negligencia, y no a la ciencia química en sí.",
+    "saberes": [
+     "QUIM.2.C.2.1"
+    ]
+   },
+   {
+    "id": "4.3",
+    "ce": "4",
+    "texto": "Explicar, empleando los conocimientos científicos adecuados, cuáles son los beneficios de los numerosos productos de la tecnología química y cómo su empleo y aplicación han contribuido al progreso de la sociedad.",
+    "saberes": [
+     "QUIM.2.C.2.2"
+    ]
+   },
+   {
+    "id": "5.1",
+    "ce": "5",
+    "texto": "Reconocer la importante contribución en la Química del trabajo colaborativo entre especialistas de diferentes disciplinas científicas poniendo de relieve las conexiones entre las leyes y teorías propias de cada una de ellas.",
+    "saberes": [
+     "QUIM.2.A.1.1"
+    ]
+   },
+   {
+    "id": "5.2",
+    "ce": "5",
+    "texto": "Reconocer la aportación de la Química al desarrollo del pensamiento científico y a la autonomía de pensamiento crítico a través de la puesta en práctica de las metodologías de trabajo propias de las disciplinas científicas.",
+    "saberes": [
+     "QUIM.2.A.2.1"
+    ]
+   },
+   {
+    "id": "5.3",
+    "ce": "5",
+    "texto": "Resolver problemas relacionados con la Química y estudiar situaciones relacionadas con esta ciencia, reconociendo la importancia de la contribución particular de cada miembro del equipo y la diversidad de pensamiento y consolidando habilidades sociales positivas en el seno de equipos de trabajo.",
+    "saberes": [
+     "QUIM.2.C.3.2"
+    ]
+   },
+   {
+    "id": "5.4",
+    "ce": "5",
+    "texto": "Representar y visualizar de forma eficiente los conceptos de Química que presenten mayores dificultades utilizando herramientas digitales y recursos variados, incluyendo experiencias de laboratorio real y virtual.",
+    "saberes": [
+     "QUIM.2.A.2.2",
+     "QUIM.2.A.2.3",
+     "QUIM.2.A.4.2",
+     "QUIM.2.C.1.2"
+    ]
+   },
+   {
+    "id": "6.1",
+    "ce": "6",
+    "texto": "Explicar y razonar los conceptos fundamentales que se encuentran en la base de la Química aplicando los conceptos, leyes y teorías de otras disciplinas científicas (especialmente de la física) a través de la experimentación y la indagación.",
+    "saberes": [
+     "QUIM.2.A.1.2",
+     "QUIM.2.B.1.1",
+     "QUIM.2.B.1.4",
+     "QUIM.2.B.1.5"
+    ]
+   },
+   {
+    "id": "6.2",
+    "ce": "6",
+    "texto": "Deducir las ideas fundamentales de otras disciplinas científicas (por ejemplo, la biología o la tecnología) por medio de la relación entre sus contenidos básicos y las leyes y teorías que son propias de la Química.",
+    "saberes": [
+     "QUIM.2.A.4.5",
+     "QUIM.2.B.4.3"
+    ]
+   },
+   {
+    "id": "6.3",
+    "ce": "6",
+    "texto": "Solucionar problemas y cuestiones que son característicos de la Química utilizando las herramientas provistas por las matemáticas y la tecnología, reconociendo así la relación entre los fenómenos experimentales y naturales y los conceptos propios de esta disciplina.",
+    "saberes": [
+     "QUIM.2.B.1.2",
+     "QUIM.2.B.1.3",
+     "QUIM.2.B.3.1"
+    ]
+   }
+  ],
+  "saberes": [
+   {
+    "id": "QUIM.2.A.1.1",
+    "texto": "Radiación electromagnética. Los espectros atómicos como responsables de la necesidad de la revisión del modelo atómico. Relevancia de este fenómeno en el contexto del desarrollo histórico del modelo atómico. El espectro de emisión del hidrógeno.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.1.2",
+    "texto": "Interpretación de los espectros de emisión y absorción de los elementos. Relación con la estructura electrónica del átomo.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.2.1",
+    "texto": "Teoría atómica de Planck. Relación entre el fenómeno de los espectros atómicos y la cuantización de la energía. Del modelo de Bohr a los modelos mecano-cuánticos: necesidad de una estructura electrónica en diferentes niveles. Modelo atómico de Bohr. Postulados. Energía de las órbitas del átomo de hidrógeno. Interpretación de los espectros de emisión y absorción de los elementos. Relación con la estructura electrónica del átomo. Aciertos y limitaciones del modelo atómico de Bohr.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.2.2",
+    "texto": "Principio de incertidumbre de Heisenberg y doble naturaleza onda-corpúsculo del electrón. Modelo mecánico-cuántico del átomo. Naturaleza probabilística del concepto de orbital.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.2.3",
+    "texto": "Números cuánticos y principio de exclusión de Pauli. Principio de máxima multiplicidad de Hund. Principio de Aufbau, Building-up o Construcción Progresiva. Utilización del diagrama de Moeller para escribir la configuración electrónica de los elementos químicos.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.3.1",
+    "texto": "Naturaleza experimental del origen de la tabla periódica en cuanto al agrupamiento de los elementos basándose en sus propiedades. La teoría atómica actual y su relación con las leyes experimentales observadas.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.3.2",
+    "texto": "Posición de un elemento en la tabla periódica a partir de su configuración electrónica.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.3.3",
+    "texto": "Propiedades periódicas: radio atómico, radio iónico, energía de ionización, afinidad electrónica, electronegatividad. Aplicación a la predicción de los valores de las propiedades de los elementos de la tabla a partir de su posición en la misma.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.3.4",
+    "texto": "Formulación y nomenclatura de compuestos inorgánicos.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.4.1",
+    "texto": "Tipos de enlace a partir de las características de los elementos individuales que lo forman. Energía implicada en la formación de moléculas, de cristales y de estructuras macroscópicas. Propiedades de las sustancias químicas.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.4.2",
+    "texto": "Enlace covalente. Modelos de Lewis, RPECV e hibridación de orbitales. Geometría de compuestos moleculares y las características de los sólidos. Polaridad del enlace y de la molécula. Propiedades de las sustancias químicas con enlace covalente y características de los sólidos covalentes y moleculares.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.4.3",
+    "texto": "Enlace iónico. Energía intercambiada en la formación de cristales iónicos. Ciclo de Born-Haber. Energía intercambiada en la formación de cristales iónicos.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.4.4",
+    "texto": "Enlace metálico. Modelos de la nube electrónica y la teoría de bandas para explicar las propiedades características de los cristales metálicos.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.A.4.5",
+    "texto": "Fuerzas intermoleculares a partir de las características del enlace químico y la geometría de las moléculas: enlaces de hidrógeno, fuerzas de dispersión y fuerzas entre dipolos permanentes. Propiedades macroscópicas de compuestos moleculares.",
+    "bloque": "A"
+   },
+   {
+    "id": "QUIM.2.B.1.1",
+    "texto": "Primer principio de la termodinámica: intercambios de energía entre sistemas a través del calor y del trabajo.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.1.2",
+    "texto": "Ecuaciones termoquímicas. Concepto de entalpía de reacción. Procesos endotérmicos y exotérmicos.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.1.3",
+    "texto": "Balance energético entre productos y reactivos mediante la ley de Hess, a través de la entalpía de formación estándar o de las energías de enlace, para obtener la entalpía de una reacción.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.1.4",
+    "texto": "Segundo principio de la termodinámica. La entropía como magnitud que afecta a la espontaneidad e irreversibilidad de los procesos químicos.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.1.5",
+    "texto": "Cálculo de la energía de Gibbs de las reacciones químicas y espontaneidad de las mismas en función de la temperatura del sistema.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.2.1",
+    "texto": "Teoría de las colisiones como modelo a escala microscópica de las reacciones químicas. Conceptos de velocidad de reacción y energía de activación.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.2.2",
+    "texto": "Influencia de las condiciones de reacción sobre la velocidad de la misma.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.2.3",
+    "texto": "Ley diferencial de la velocidad de una reacción química y los órdenes de reacción a partir de datos experimentales de velocidad de reacción.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.3.1",
+    "texto": "Reversibilidad de las reacciones químicas. El equilibrio químico como proceso dinámico: ecuaciones de velocidad y aspectos termodinámicos. Expresión de la constante de equilibrio mediante la ley de acción de masas.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.3.2",
+    "texto": "La constante de equilibrio de reacciones en las que los reactivos se encuentren en diferente estado físico. Relación entre ΔC y ΔP y producto de solubilidad en equilibrios heterogéneos.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.3.3",
+    "texto": "Principio de Le Châtelier y el cociente de reacción. Evolución de sistemas en equilibrio a partir de la variación de las condiciones de concentración, presión o temperatura del sistema.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.4.1",
+    "texto": "Naturaleza ácida o básica de una sustancia a partir de las teorías de Arrhenius y de Brønsted y Lowry.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.4.2",
+    "texto": "Ácidos y bases fuertes y débiles. Grado de disociación en disolución acuosa.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.4.3",
+    "texto": "PH de disoluciones ácidas y básicas. Expresión de las constantes Δa y Δb.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.4.4",
+    "texto": "Concepto de pares ácido y base conjugados. Carácter ácido o básico de disoluciones en las que se produce la hidrólisis de una sal.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.4.5",
+    "texto": "Reacciones entre ácidos y bases. Concepto de neutralización. Volumetrías ácido-base.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.4.6",
+    "texto": "Ácidos y bases relevantes a nivel industrial y de consumo, con especial incidencia en el proceso de la conservación del medioambiente.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.5.1",
+    "texto": "Estado de oxidación. Especies que se reducen u oxidan en una reacción a partir de la variación de su número de oxidación.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.5.2",
+    "texto": "Método del ion-electrón para ajustar ecuaciones químicas de oxidación-reducción. Cálculos estequiométricos y volumetrías redox.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.5.3",
+    "texto": "Potencial estándar de un par redox. Espontaneidad de procesos químicos y electroquímicos que impliquen a dos pares redox.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.5.4",
+    "texto": "Leyes de Faraday: cantidad de carga eléctrica y las cantidades de sustancia en un proceso electroquímico. Cálculos estequiométricos en cubas electrolíticas.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.B.5.5",
+    "texto": "Reacciones de oxidación y reducción en la fabricación y funcionamiento de baterías eléctricas, celdas electrolíticas y pilas de combustible, así como en la prevención de la corrosión de metales.",
+    "bloque": "B"
+   },
+   {
+    "id": "QUIM.2.C.1.1",
+    "texto": "Fórmulas moleculares y desarrolladas de compuestos orgánicos. Diferentes tipos de isomería estructural.",
+    "bloque": "C"
+   },
+   {
+    "id": "QUIM.2.C.1.2",
+    "texto": "Modelos moleculares o técnicas de representación 3D de moléculas. Isómeros espaciales de un compuesto y sus propiedades.",
+    "bloque": "C"
+   },
+   {
+    "id": "QUIM.2.C.2.1",
+    "texto": "Principales propiedades químicas de las distintas funciones orgánicas. Comportamiento en disolución o en reacciones químicas.",
+    "bloque": "C"
+   },
+   {
+    "id": "QUIM.2.C.2.2",
+    "texto": "Principales tipos de reacciones orgánicas. Productos de la reacción entre compuestos orgánicos y las correspondientes ecuaciones químicas.",
+    "bloque": "C"
+   },
+   {
+    "id": "QUIM.2.C.3.1",
+    "texto": "Proceso de formación de los polímeros a partir de sus correspondientes monómeros. Estructura y propiedades.",
+    "bloque": "C"
+   },
+   {
+    "id": "QUIM.2.C.3.2",
+    "texto": "Clasificación de los polímeros según su naturaleza, estructura y composición. Aplicaciones, propiedades y riesgos medioambientales asociados.",
+    "bloque": "C"
+   }
+  ]
+ }
+}

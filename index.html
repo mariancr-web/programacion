@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programaciones didácticas MARIANCR</title>
+<meta name="claude:search" content="Borrador editable de una web para gestionar programaciones didácticas LOMLOE de cinco materias de ciencias. Permite elegir con desplegables los criterios, saberes e instrumentos de cada tema y muestra la temporalización por evaluaciones, la ficha de cada unidad con criterios, saberes e instrumentos de evaluación, un mapa de criterios por unidad y una revisión automática de incoherencias. Estética sobria con cabecera oscura y color por curso.">
+<meta name="theme-color" content="#1E293B">
+<link rel="stylesheet" href="mariancr.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="mcr mcr-app curso-1eso">
+<header class="mcr-barra">
+  <a class="mcr-barra__marca" href="#"><img src="logo-negativo.svg" alt="MARIANCR"><span class="mcr-barra__nombre">Programaciones</span></a>
+  <div class="cuenta" id="cuenta"></div>
+  <span class="borrador">Borrador</span>
+</header>
+
+<section class="mcr-trama-banda mcr-hero cab">
+  <div class="mcr-contenedor ancho">
+    <p class="cab__curso" id="cabCurso">Curso 2026-2027</p>
+    <h1 class="mcr-titulo" id="titulo">Programaciones didácticas</h1>
+    <nav class="mcr-filtros" id="materias" aria-label="Materia"></nav>
+  </div>
+</section>
+
+<nav class="vistas" aria-label="Vista">
+  <div class="mcr-contenedor ancho vistas__fila" id="vistas"></div>
+</nav>
+
+<main class="mcr-contenedor ancho" id="vista">
+  <p class="mcr-suave cargando">Cargando tus programaciones…</p>
+</main>
+
+<footer class="mcr-pie-app">MARIANCR · Herramienta · Programaciones</footer>
+<script src="app.js"></script>
+<script type="module" src="nube.js"></script>
+</body>
+</html>
